@@ -1,0 +1,351 @@
+
+name: Final GOAT · CI, Build and GitHub Pages Deploy
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: final-goat-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Final GOAT full regression and Stage 120–121 acceptance gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    permissions:
+      contents: read
+    env:
+      CHROMIUM_EXECUTABLE: /usr/bin/chromium
+      CI: 'true'
+
+    steps:
+      - name: Checkout the commit being validated
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up the pinned Node.js Active LTS runtime
+        uses: actions/setup-node@v7.1.0
+        with:
+          node-version: 26.13.1
+          check-latest: false
+          package-manager-cache: false
+
+      - name: Set up Python for browser acceptance
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+
+      # FIXED: No longer depends on npm's engine-strict config.
+      - name: Confirm supported runtime versions
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          echo "Node.js: $(node --version)"
+          echo "npm: $(npm --version)"
+          echo "Python: $(python --version)"
+
+          node -e '
+            const [major, minor, patch] =
+              process.versions.node.split(".").map(Number);
+
+            if (major !== 26 || minor !== 13 || patch !== 1) {
+              console.error(
+                `Expected Node.js 26.13.1; received ${process.version}`
+              );
+              process.exit(1);
+            }
+          '
+
+          python -c '
+          import sys
+          if sys.version_info[:2] != (3, 13):
+              raise SystemExit(
+                  f"Expected Python 3.13; received {sys.version}"
+              )
+          print(f"Python runtime accepted: {sys.version.split()[0]}")
+          '
+
+      - name: Restore losslessly archived documentation and test source
+        run: python tools/restore_source_archives.py --extract all
+
+      - name: Restore losslessly archived JavaScript and CSS source
+        run: python tools/restore_code_archives.py --extract all
+
+      - name: Restore losslessly archived original 84-day JSON source
+        run: python tools/restore_data_archives.py --extract all
+
+      - name: Verify weekly runtime data packages
+        run: python tools/build_weekly_data.py --check
+
+      - name: Install the pinned Python browser dependency
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          python -m pip install \
+            --disable-pip-version-check \
+            --requirement requirements-ci.txt
+
+          python -m playwright install --with-deps chromium
+
+          PLAYWRIGHT_CHROMIUM="$(
+            python -c '
+          from playwright.sync_api import sync_playwright
+          p = sync_playwright().start()
+          print(p.chromium.executable_path)
+          p.stop()
+          '
+          )"
+
+          test -f "$PLAYWRIGHT_CHROMIUM"
+
+          sudo ln -sfn \
+            "$PLAYWRIGHT_CHROMIUM" \
+            /usr/bin/chromium
+
+          test -x /usr/bin/chromium
+          /usr/bin/chromium --version
+
+      # FIXED: Enforce package engine requirements at install time.
+      - name: Install exact project dependencies with strict engine enforcement
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          npm install \
+            --engine-strict \
+            --ignore-scripts \
+            --no-audit \
+            --no-fund \
+            --no-package-lock \
+            --no-save
+
+          npm ls ts-fsrs @open-spaced-repetition/srs-kit
+
+      - name: Verify committed source checksums before tests
+        run: sha256sum --check SHA256SUMS.txt
+
+      - name: Verify FSRS v6 integration on Node 26 Active LTS
+        run: node tests/run_stage104_ts_fsrs_v6.mjs
+
+      - name: Run historical regression groups 1–43
+        run: |
+          python tests/run_final_goat_ci.py 1 22
+          python tests/run_final_goat_ci.py 23 43
+
+      - name: Run historical regression groups 44–90
+        run: |
+          python tests/run_final_goat_ci.py 44 52
+          python tests/run_final_goat_ci.py 53 58
+          python tests/run_final_goat_ci.py 59 64
+          python tests/merge_final_goat_ci_44_64.py
+
+          python tests/run_final_goat_ci.py 65 70
+          python tests/run_final_goat_ci.py 71 74
+          python tests/run_final_goat_ci.py 75 78
+          python tests/run_final_goat_ci.py 79 81
+          python tests/run_final_goat_ci.py 82 85
+          python tests/run_final_goat_ci.py 86 88
+          python tests/run_final_goat_ci.py 89 90
+
+          python tests/merge_final_goat_ci_reports.py
+
+      - name: Run Stage 103 ACL importer regression
+        run: |
+          node tests/run_stage103_acl.js
+          python tests/run_stage103_static_qa.py
+          python tests/browser_stage103_smoke.py
+
+      - name: Run Stage 111 backup, restore and offline acceptance
+        run: |
+          python tests/run_stage111_static_qa.py
+          python tests/browser_stage111_acceptance.py
+
+      - name: Run Stage 112 source and audio integrity
+        run: |
+          python tests/run_stage112_static_qa.py
+          node tests/run_stage112_source_audio.js
+          python tests/run_listening_provenance_guard.py
+
+      - name: Run Stage 113 Writing evidence calibration tests
+        run: npm run test:stage113
+
+      - name: Run Stage 114 source-reading integrity tests
+        run: npm run test:stage114
+
+      - name: Run Stage 115 Vocabulary Intelligence tests
+        run: npm run test:stage115
+
+      - name: Run Stage 116 platform optimization regression
+        run: npm run test:stage116
+
+      - name: Run Stage 6 data-performance and quota-aware PWA regression
+        run: npm run test:stage6
+
+      - name: Run Stage 7 PWA lifecycle, offline and real Chromium acceptance
+        run: npm run test:stage7
+
+      - name: Run Stage 8 independent data, source and deploy acceptance
+        run: npm run test:stage8
+
+      - name: Run Stage 9 repository-agnostic deployment and cache isolation acceptance
+        run: npm run test:stage9
+
+      - name: Run Writing assessment and source-integrity tests
+        run: npm run test:stage106
+
+      - name: Run Speaking assessment and descriptor-reference tests
+        run: npm run test:stage109
+
+      - name: Run combined assessment-integrity and protected-curriculum QA
+        run: npm run test:assessment-integrity
+
+      - name: Restore source reports before final whole-tree acceptance
+        run: |
+          rm -rf docs
+          python tools/restore_source_archives.py --extract docs
+          sha256sum --check SHA256SUMS.txt
+
+      - name: Run Stage 117 release and public artifact acceptance
+        run: npm run test:stage117
+
+      - name: Run Stage 118 foundation reconstruction acceptance
+        run: npm run test:stage118
+
+      - name: Run Stage 119 intelligence integration acceptance
+        run: npm run test:stage119
+
+      - name: Run Stage 120 final architecture and learner-flow acceptance
+        run: npm run test:stage120
+
+      - name: Run Stage 121 repository and release workflow gate
+        run: npm run test:stage121
+
+      - name: Run technical shell CSS bundle and integrity acceptance
+        run: npm run test:technical-release
+
+      - name: Restore test-generated reports and verify source tree again
+        run: |
+          rm -rf docs
+          python tools/restore_source_archives.py --extract docs
+          sha256sum --check SHA256SUMS.txt
+
+  deploy:
+    name: Deploy only a successful, trusted repository-default-branch commit
+    needs: validate
+
+    if: >-
+      ${{
+        needs.validate.result == 'success' &&
+        (github.event_name == 'push' || github.event_name == 'workflow_dispatch') &&
+        github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+      }}
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    env:
+      VERIFIED_SHA: ${{ github.sha }}
+      TARGET_BRANCH: ${{ github.event.repository.default_branch }}
+
+    steps:
+      - name: Checkout the exact commit validated by the preceding job
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: true
+
+      - name: Confirm this is still the latest branch commit
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          remote_sha="$(
+            git ls-remote origin "refs/heads/${TARGET_BRANCH}" |
+            awk 'NR==1 {print $1}'
+          )"
+
+          if [ -z "$remote_sha" ] || [ "$remote_sha" != "$VERIFIED_SHA" ]; then
+            echo "::error::The successful CI commit is no longer the latest ${TARGET_BRANCH} commit."
+            exit 1
+          fi
+
+          test "$(git rev-parse HEAD)" = "$VERIFIED_SHA"
+
+      - name: Set up Python for public artifact construction
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+
+      - name: Restore losslessly archived documentation and test source
+        run: python tools/restore_source_archives.py --extract all
+
+      - name: Restore losslessly archived JavaScript and CSS source
+        run: python tools/restore_code_archives.py --extract all
+
+      - name: Restore losslessly archived original 84-day JSON source
+        run: python tools/restore_data_archives.py --extract all
+
+      - name: Verify weekly runtime data packages
+        run: python tools/build_weekly_data.py --check
+
+      - name: Install the pinned YAML parser for the independent deploy gate
+        run: python -m pip install --disable-pip-version-check PyYAML==6.0.3
+
+      - name: Configure GitHub Pages and discover the target base path
+        id: pages
+        uses: actions/configure-pages@v6.0.0
+
+      - name: Run independent Stage 8 deployment acceptance before publishing
+        run: python tests/run_stage8_deploy_acceptance.py
+
+      - name: Verify source checksums and build the allowlisted Pages site
+        env:
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          sha256sum --check SHA256SUMS.txt
+
+          python tools/build_pages_artifact.py \
+            --output "$RUNNER_TEMP/ielts-boost-pages" \
+            --base-path "$PAGES_BASE_PATH"
+
+          python tests/run_stage117_pages_smoke.py \
+            --site "$RUNNER_TEMP/ielts-boost-pages" \
+            --base-path "$PAGES_BASE_PATH"
+
+      - name: Upload only the verified public site
+        uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: ${{ runner.temp }}/ielts-boost-pages
+          include-hidden-files: true
+
+      - name: Deploy the verified IELTS Boost site
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1
+
+      - name: Verify the deployed public Pages URL and every app asset
+        run: python tests/verify_live_pages.py "${{ steps.deployment.outputs.page_url }}"
