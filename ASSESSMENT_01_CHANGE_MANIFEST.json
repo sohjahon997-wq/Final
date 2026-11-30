@@ -1,0 +1,251 @@
+{
+  "direction": "Writing & Speaking assessment reliability",
+  "release_label": "finally-03-assessment-evidence",
+  "date": "2026-11-29",
+  "base_archive": "finally-02-listening-source-first.zip",
+  "summary": [
+    "Speaking review now provides a locally rendered, paraphrased IELTS public-descriptor reference for Bands 4–9 across all four criteria.",
+    "Speaking remains a self-review aid; the platform does not infer an IELTS Speaking band from audio, transcript, pauses, WPM or Azure metrics.",
+    "Writing result now labels the four-criterion average for the selected single task and states that it is not an official task or overall Writing band.",
+    "Writing result explains Task 2 weighting without combining the Task 1 and Task 2 estimates in this module.",
+    "Benchmark scope is represented explicitly as four whole-task reference anchors, zero criterion-level gold labels, and no statistical calibration claim."
+  ],
+  "privacy": {
+    "speaking_cloud_enabled": false,
+    "speaking_worker_url_configured": false,
+    "speaking_turnstile_site_key_configured": false,
+    "writing_gateway_endpoint_configured": false,
+    "writing_turnstile_site_key_configured": false,
+    "no_live_audio_upload_performed": true,
+    "no_live_ai_assessment_performed": true
+  },
+  "curriculum": {
+    "day_files_expected": 84,
+    "day_files_verified_unchanged": 84,
+    "modified": false
+  },
+  "test_summary": {
+    "verified_passes": 288,
+    "failed": 0,
+    "skipped": 3,
+    "skip_reason": "Three local-PDF exact-page browser checks in Stage113 require private PDF fixture files that are not present in this ZIP."
+  },
+  "test_suites": [
+    {
+      "name": "Stage105 Writing guardrails",
+      "passed": 17,
+      "failed": 0
+    },
+    {
+      "name": "Stage106 Writing Worker",
+      "passed": 23,
+      "failed": 0
+    },
+    {
+      "name": "Stage106 Writing client",
+      "passed": 12,
+      "failed": 0
+    },
+    {
+      "name": "Stage106 Writing static QA",
+      "passed": 40,
+      "failed": 0
+    },
+    {
+      "name": "Stage106 Chromium browser smoke",
+      "passed": 19,
+      "failed": 0
+    },
+    {
+      "name": "Stage108 Speaking exam mode",
+      "passed": 6,
+      "failed": 0
+    },
+    {
+      "name": "Stage109 Speaking unit",
+      "passed": 19,
+      "failed": 0
+    },
+    {
+      "name": "Stage109 Speaking Worker",
+      "passed": 16,
+      "failed": 0
+    },
+    {
+      "name": "Stage109 Speaking static QA",
+      "passed": 30,
+      "failed": 0
+    },
+    {
+      "name": "Stage109 Chromium browser smoke",
+      "passed": 12,
+      "failed": 0
+    },
+    {
+      "name": "Stage113 Writing calibration unit",
+      "passed": 19,
+      "failed": 0
+    },
+    {
+      "name": "Stage113 Writing static QA",
+      "passed": 24,
+      "failed": 0
+    },
+    {
+      "name": "Stage113 local-reference browser smoke",
+      "passed": 5,
+      "failed": 0,
+      "skipped": 3
+    },
+    {
+      "name": "Stage121 repository/release gate",
+      "passed": 27,
+      "failed": 0
+    },
+    {
+      "name": "Assessment and curriculum integrity",
+      "passed": 19,
+      "failed": 0
+    }
+  ],
+  "not_tested": [
+    "Live OpenAI assessment request and model quality; endpoint and secret remain unconfigured.",
+    "Live Azure speech recognition/pronunciation upload; cloud route remains disabled by default.",
+    "Independent examiner marking / inter-rater comparison on a fresh criterion-level dataset.",
+    "Physical Android microphone acceptance, live GitHub Pages deployment and remote GitHub Actions execution.",
+    "Three Stage113 exact-page flows with local private PDF fixtures absent from this ZIP."
+  ],
+  "base_archive_integrity": {
+    "source_entries": 1174,
+    "missing_original_entries": 0,
+    "originals_preserved": true
+  },
+  "change_inventory": {
+    "modified_existing_files": [
+      {
+        "path": ".github/workflows/ci.yml",
+        "sha256": "979373e9711a0dff86e1af07ef17804eafeb0d51034e6193afa87f3c7a9ac106",
+        "bytes": 5843
+      },
+      {
+        "path": "assets/css/stage109-speaking-intelligence.css",
+        "sha256": "b4df9be22b24aa8cb3d3d96edeb2160448299e7fa5fbbbfd698a345b288a8a25",
+        "bytes": 5451
+      },
+      {
+        "path": "assets/js/release-check.js",
+        "sha256": "e7320b944ab1f8e8e82e3a885652a0f495dcfb6efb993cadabd5c3834a52fe0c",
+        "bytes": 95255
+      },
+      {
+        "path": "assets/js/stages/stage106-ai-writing-scoring.js",
+        "sha256": "82a8f2549dfe26b96b5de5c9481ee3a91f1c03f41a73930394dcf5fee876c361",
+        "bytes": 29694
+      },
+      {
+        "path": "assets/js/stages/stage109-speaking-intelligence.js",
+        "sha256": "9846efc89f48ad20771a957889a4ec3e7435269cb96c1d069b3cfc48800ba1f1",
+        "bytes": 51289
+      },
+      {
+        "path": "data/stage109-speaking-intelligence.json",
+        "sha256": "175362cae450c9123e1c25722ecf46ce50bd37dce799bc3c799ac91e84ede66b",
+        "bytes": 6769
+      },
+      {
+        "path": "data/stage113-writing-reference-index.json",
+        "sha256": "fe6a387ef48f62b83cff49859456af4a666fea1207f0639d10833c81b46137b7",
+        "bytes": 43452
+      },
+      {
+        "path": "data/stage91-production-hardening.json",
+        "sha256": "c702ca7215d1fa9ffb7b452f68e756d2547c243847d67e92ca3e2e6e52f2b855",
+        "bytes": 1845
+      },
+      {
+        "path": "docs/STAGE106_BROWSER_QA.json",
+        "sha256": "72fd0b02cc2e69d7e4d5d093f398aef4695d68c5dfcd8b0cb831e09ee4346701",
+        "bytes": 4064
+      },
+      {
+        "path": "docs/STAGE109_STATIC_QA.json",
+        "sha256": "af87f8f0f0bf818536f929f1735f64202abcefefc7ceb48b2382337deb938b79",
+        "bytes": 4302
+      },
+      {
+        "path": "docs/STAGE109_UNIT_QA.json",
+        "sha256": "8032e33bd9fbf4038702f94e1fb5bf20d04f1388a0e82f55cf6223bcf5c42b80",
+        "bytes": 266
+      },
+      {
+        "path": "package.json",
+        "sha256": "1fc6306a5826dae282636607a9284e99bd37d71583a9f59b953798a8e2a7fecf",
+        "bytes": 5749
+      },
+      {
+        "path": "sw.js",
+        "sha256": "826a0ebbd7a9279112d59de0a164c2ffef34c78edd3c0c2b71fa2f060d766948",
+        "bytes": 19395
+      },
+      {
+        "path": "tests/browser_stage106_smoke.py",
+        "sha256": "6f11972e7a5eb7a841c1fcbf5952abdaced7ae47fb923532889272510b7903db",
+        "bytes": 16047
+      },
+      {
+        "path": "tests/run_stage106_static_qa.py",
+        "sha256": "9cbc433a79e0cc11aa11020b6abe3295e97a5b058c0d7456856381f6b4b3d6b3",
+        "bytes": 14912
+      },
+      {
+        "path": "tests/run_stage109_speaking_intelligence.js",
+        "sha256": "a0a22c22bab8ae00b4c96cd1c5c38086a16ac53df2c612ec4787395a6785739c",
+        "bytes": 10761
+      },
+      {
+        "path": "tests/run_stage109_static_qa.py",
+        "sha256": "3844238d8854afb4d25ddb2bd2fa38c109903c1037d713e0ed052825c1b84867",
+        "bytes": 9343
+      },
+      {
+        "path": "tests/run_stage113_static_qa.py",
+        "sha256": "95017b0acc4f1700de929cf7fba26f02bc7644a81ff182f3db79b4ff8aa34321",
+        "bytes": 5861
+      },
+      {
+        "path": "tests/run_stage121_release_gate.py",
+        "sha256": "ace68e9450680c535c9b7a3203aefd3a9252d1d22237c9caa380dc4f45c60848",
+        "bytes": 8080
+      }
+    ],
+    "added_files": [
+      {
+        "path": "ASSESSMENT_01_RELEASE_NOTES_UZ.md",
+        "sha256": "9871ad23c4064116481d8f3ffe4e629216a3d8aaf287c68cb099cb1c56fba1a2",
+        "bytes": 2433
+      },
+      {
+        "path": "docs/ASSESSMENT_01_QA.json",
+        "sha256": "2bd10c0f6bf6dfd22145b352aa9d5088f19f2edb45176eb71af9d4c4ecc69063",
+        "bytes": 3380
+      },
+      {
+        "path": "docs/ASSESSMENT_01_QA_REPORT_UZ.md",
+        "sha256": "5b056c2610cd50b11cd346a20f496727e4a34f5c50299f32516a1297a1be96ae",
+        "bytes": 3109
+      },
+      {
+        "path": "tests/run_assessment_direction_qa.py",
+        "sha256": "50d58ea28ade272416cc1d582feb8a586734e2be909dd25f0fdb13e5784773ad",
+        "bytes": 7862
+      }
+    ],
+    "deleted_existing_files": [],
+    "manifest_self_hash_included": false
+  },
+  "protected_curriculum_check": {
+    "expected": 84,
+    "verified_unchanged": 84,
+    "result": "PASS"
+  }
+}

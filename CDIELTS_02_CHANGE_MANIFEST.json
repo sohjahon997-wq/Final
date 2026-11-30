@@ -1,0 +1,206 @@
+{
+  "release": "finally-04-cdielts-experience",
+  "base_release_zip": "finally-03-writing-speaking-reliability.zip",
+  "date": "2026-11-29",
+  "scope": [
+    "CD IELTS Reading/Writing UX",
+    "Listening answer review",
+    "Full Mock practice timing",
+    "previous Writing/Speaking gap closure",
+    "release diagnostics and regression tests"
+  ],
+  "explicitly_protected": {
+    "curriculum_files": 84,
+    "curriculum_files_sha256_identical": true,
+    "audio_mp3_files": 84,
+    "audio_files_sha256_identical": true,
+    "previous_zip_files": 1179,
+    "previous_zip_files_missing": 0,
+    "new_audio_files": 0,
+    "new_publisher_pdf_files": 0
+  },
+  "runtime_files_changed": [
+    "assets/js/stages/stage97-computer-mode.js",
+    "assets/css/stage97-computer-mode.css",
+    "assets/js/stages/stage98-listening-mock-voice.js",
+    "assets/css/stage98-listening-mock-voice.css",
+    "assets/js/stages/stage100-full-mock.js",
+    "data/stage100-full-mock.json",
+    "assets/js/stages/stage113-writing-calibration.js",
+    "sw.js",
+    "assets/js/release-check.js",
+    "data/stage91-production-hardening.json"
+  ],
+  "test_files_updated_or_used": [
+    "tests/run_stage97_computer_mode.js",
+    "tests/run_stage97_static_qa.py",
+    "tests/browser_stage97_smoke.py",
+    "tests/run_stage98_listening_mock.js",
+    "tests/run_stage98_static_qa.py",
+    "tests/browser_stage98_smoke.py",
+    "tests/run_stage100_full_mock.js",
+    "tests/run_stage100_static_qa.py",
+    "tests/browser_stage100_smoke.py",
+    "tests/run_stage113_writing_calibration.js",
+    "tests/run_stage113_static_qa.py",
+    "tests/browser_stage113_smoke.py"
+  ],
+  "qa_files": [
+    "docs/CDIELTS_02_QA_REPORT_UZ.md",
+    "docs/CDIELTS_02_TEST_MATRIX.json",
+    "CDIELTS_02_RELEASE_NOTES_UZ.md",
+    "docs/ASSESSMENT_02_GAP_CLOSURE_UZ.md"
+  ],
+  "test_summary": {
+    "release": "CDIELTS-02 / finally-04",
+    "generated_local_date": "2026-11-29",
+    "suite": "Final GOAT regression + CD IELTS + assessment-gap closure",
+    "full_ci_commands": {
+      "total": 90,
+      "passed": 90,
+      "failed": 0,
+      "coverage_ranges": [
+        "1-22: 22/22",
+        "23-45: 23/23",
+        "46: Final GOAT preflight 55/55",
+        "47-64: 18/18",
+        "65-78: 14/14",
+        "79-90: 12/12"
+      ]
+    },
+    "cdielts_tests": {
+      "stage97_reading_writing": {
+        "unit": "18/18 PASS",
+        "static": "27/27 PASS",
+        "browser": "PASS; local Chromium smoke; split pane, 40-slot nav, question controls, theme, notes/highlight, task editor, autosave, mobile viewport, no console errors"
+      },
+      "stage98_listening": {
+        "unit": "14/14 PASS",
+        "static": "29/29 PASS",
+        "browser": "18/18 PASS",
+        "checks": [
+          "30-minute practice test",
+          "separate 2-minute answer-review phase",
+          "one-play audio sections",
+          "volume change persists and applies to Web Speech playback",
+          "review phase disables audio and volume",
+          "manual finish enters review before submission",
+          "history stores review seconds"
+        ]
+      },
+      "stage100_full_mock": {
+        "unit": "11/11 PASS",
+        "static": "31/31 PASS",
+        "browser": "19/19 PASS",
+        "timing": {
+          "listening_minutes": 32,
+          "reading_minutes": 60,
+          "writing_minutes": 60,
+          "speaking_practice_addon_minutes": 14,
+          "core_minutes": 152,
+          "practice_sequence_minutes": 166
+        },
+        "policy": "Speaking 14m is explicitly a practice add-on, not a claim that the official computer-delivered test is one continuous 166-minute exam."
+      },
+      "stage113_writing_reference": {
+        "unit": "19/19 PASS",
+        "static": "24/24 PASS",
+        "browser": "8 PASS; 0 SKIP",
+        "scope": "Synthetic PDF fixtures validate file-name/header preflight and generated #page locator only; actual learner PDF title/page/content is not verified; no upload requests."
+      }
+    },
+    "assessment_regression": {
+      "stage105_writing_guardrails": "17/17 unit; 25/25 static; 12/12 browser PASS",
+      "stage106_writing_worker": "23/23 Worker; 12/12 client; 40/40 static; 19/19 browser PASS",
+      "stage108_speaking_exam_mode": "6/6 unit; 22/22 static; 18/18 browser PASS",
+      "stage109_speaking_intelligence": "19/19 unit; 16/16 Worker; 30/30 static; 12/12 browser PASS",
+      "assessment_integrity": "19/19 PASS"
+    },
+    "integrity": {
+      "previous_zip_files": 1179,
+      "missing_previous_files": 0,
+      "curriculum_day_files_checked": 84,
+      "curriculum_changed": 0,
+      "mp3_files_checked": 84,
+      "mp3_changed": 0,
+      "new_audio_files": 0,
+      "new_publisher_pdf_files": 0
+    },
+    "not_claimed": [
+      "No live GitHub Pages deploy or public production smoke was performed.",
+      "No real Android phone/tablet acceptance or low-end device test was performed.",
+      "No actual user-supplied PDF contents were inspected; synthetic fixtures only tested file preflight and page-link generation.",
+      "Writing AI Worker endpoint/Turnstile settings remain unconfigured in the public ZIP; no secret was invented.",
+      "Speaking Azure cloud path remains disabled by default and was not called.",
+      "No examiner-labelled criterion-level gold dataset exists; statistical Writing/Speaking calibration is not claimed.",
+      "No official Cambridge/IELTS publisher passage/audio/question bank is bundled; reading prompts must come from learner-authorized content."
+    ]
+  },
+  "remaining_external_dependencies": [
+    "No live Pages deploy",
+    "No Android physical device acceptance",
+    "No Writing/Cloudflare production credentials",
+    "No Azure production credentials",
+    "No examiner criterion-labelled gold dataset",
+    "No real PDF page-content verification"
+  ],
+  "production_architecture_acceptance": {
+    "stage116": {
+      "storage_fallback": "25/25 PASS",
+      "service_worker": "8/8 PASS",
+      "static": "20/20 PASS",
+      "browser": "10/10 PASS"
+    },
+    "stage117": {
+      "static": "36/36 PASS",
+      "pages_artifact": "401 files; 99,428,178 bytes; required Service Worker shell 162/162 present",
+      "local_pages_http": "25/25 PASS",
+      "symlink_exfiltration_guard": "1/1 PASS",
+      "live_public_deploy": "NOT RUN"
+    },
+    "stage118": {
+      "vocabulary_shards": "7/7 PASS",
+      "learning_contract": "9/9 PASS",
+      "vocabulary_master": "16/16 PASS",
+      "static": "28/28 PASS"
+    },
+    "stage119": {
+      "integration": "all individual node/worker integration commands passed",
+      "static": "30/30 PASS"
+    },
+    "stage120": {
+      "browser_stage100": "19/19 PASS",
+      "browser_stage101": "11/11 PASS",
+      "browser_stage102": "15/15 PASS",
+      "lazy_mock_module": "9/9 PASS",
+      "vocabulary_note": "6/6 PASS",
+      "selective_recall": "9/9 PASS",
+      "learning_integration": "6/6 PASS",
+      "dead_code_audit": "47/47 directly referenced; 0 candidate deletions",
+      "static": "30/30 PASS",
+      "aggregate_wrapper": "TIMEOUT; all component commands rerun independently and passed"
+    },
+    "stage121_release_gate": "27/27 PASS"
+  },
+  "full_ci_commands": {
+    "total": 90,
+    "passed": 90,
+    "failed": 0,
+    "coverage_ranges": [
+      "1-22: 22/22",
+      "23-45: 23/23",
+      "46: Final GOAT preflight 55/55",
+      "47-64: 18/18",
+      "65-78: 14/14",
+      "79-90: 12/12"
+    ],
+    "additional_acceptance": {
+      "Stage116": "PASS",
+      "Stage117": "PASS local artifact/HTTP only",
+      "Stage118": "PASS",
+      "Stage119": "PASS",
+      "Stage120": "all component tests PASS; npm aggregate timeout, separately rerun",
+      "Stage121": "27/27 PASS"
+    }
+  }
+}
