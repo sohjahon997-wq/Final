@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "purpose": "Lossless source preservation for Stage 4 production JS/CSS bundles; CI restores these paths before QA/build.",
+  "groups": {
+    "javascript": {
+      "archive": "archives/source-javascript.tar.gz",
+      "archive_size_bytes": 379817,
+      "archive_sha256": "bb86d912c46e6040e17803d2e2a8f72def67dce873863c7b098070356fd9b7fb",
+      "file_count": 53,
+      "uncompressed_bytes": 1342438,
+      "files": [
+        {
+          "path": "assets/js/compat/stage119-pwa-tools.js",
+          "size_bytes": 12210,
+          "sha256": "6c204d93c3495676aa5c497e0a336d210378a0d485cd4284c776ac1fd10e91de",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/compat/stage119-vocabulary-search-compat.js",
+          "size_bytes": 7806,
+          "sha256": "077b0f9d5550c1f557c8a4aef313d706f9c12b7d90b2b69ad0d237663e21387c",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/core/learning-intelligence-contract.js",
+          "size_bytes": 9645,
+          "sha256": "7c29aecae5b47d1b36f42d74fdbca8443806718875a66179bcbcbbbda269a866",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/core/stage96-data-loader.js",
+          "size_bytes": 14714,
+          "sha256": "094bad212fd011e392d497fc4d8692eb517c2ad111df74571df5ab5cdac24b11",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/core/vocabulary-shard-loader.js",
+          "size_bytes": 20549,
+          "sha256": "8bcc7a6798f4dbd4b38a0431998eb62392b8059b88028de7ca65deaeb374a540",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/modules/backup-manager.js",
+          "size_bytes": 23398,
+          "sha256": "7173fce252b3a3e9a8d4d1f08a1723f157f676884d1d4229d5af916b0ad4ba90",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage100-full-mock.js",
+          "size_bytes": 43758,
+          "sha256": "34030f01f8419f63af2be1236e210c498c053fa581d476893d3099a95ea29fa7",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage101-mock-diagnostic.js",
+          "size_bytes": 34878,
+          "sha256": "1e97e240644aac4b3003ebc95af25489475c73fe67c01e1fee993c2051c2d952",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage102-mock-progress-timeline.js",
+          "size_bytes": 30290,
+          "sha256": "6d2a9a64649d3874bc3a24eea7160aeecb2f4f38ac558d077a28bcd4f78cff7d",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage103-acl-collocation.js",
+          "size_bytes": 40654,
+          "sha256": "402a50fe2c181b05795f8d52e7ca0288c5bad9766f8b08c3293bd38cd395c71b",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage104-fsrs-study-plan.js",
+          "size_bytes": 12178,
+          "sha256": "32d83b89f80058bcd7ef82399b24a77fffb2938bcc7bb25cb03bcb900dc9c6e5",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage105-writing-guardrails.js",
+          "size_bytes": 18397,
+          "sha256": "8ae933fe5e55b0e6dc6fbe4a14a53900d0d7f9e495a2bd18341b96e35a64d832",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage106-ai-writing-scoring.js",
+          "size_bytes": 29694,
+          "sha256": "82a8f2549dfe26b96b5de5c9481ee3a91f1c03f41a73930394dcf5fee876c361",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage107-writing-revision.js",
+          "size_bytes": 51528,
+          "sha256": "60e714210db160f68d81628d29f337821bee2cf7cf4b3176b2e3941cb8327d67",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage108-speaking-exam-mode.js",
+          "size_bytes": 2014,
+          "sha256": "70d6a9c114db269afdd28f748490349690e9f956532514e1ddf1156586a0a7c7",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage109-speaking-intelligence.js",
+          "size_bytes": 51289,
+          "sha256": "9846efc89f48ad20771a957889a4ec3e7435269cb96c1d069b3cfc48800ba1f1",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage110-weekly-mentor-review.js",
+          "size_bytes": 54453,
+          "sha256": "69c7f4292e25f027e469bef361af7063e0fb2e3bd7fd5f67bd5b0213c4368c28",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage112-source-audio-import.js",
+          "size_bytes": 13139,
+          "sha256": "98a36060a3bd88305a9f9e7c5d8e8a67b86999f4b6039c67cf4ec86065a86502",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage113-writing-calibration.js",
+          "size_bytes": 14239,
+          "sha256": "32f0c37ace2bbee1c9d409a0a34d23c57cd660fa378170d32161f2d42d6e4e98",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage115-vocabulary-intelligence.js",
+          "size_bytes": 48081,
+          "sha256": "28e9a4dad10111d7f1647307223f586eb79ca02fe6c4ca797c4badc4b9ad74c3",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage116-platform-optimization.js",
+          "size_bytes": 3234,
+          "sha256": "9ecc25032e0426b99f559e7f1397cdb9a31051596199976e601d1734061822a7",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage58-adaptive.js",
+          "size_bytes": 63704,
+          "sha256": "a08473e830fb1950163822bd9c8d5862fc76a9594a20501f581c64c023302642",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage59-scoring-engine.js",
+          "size_bytes": 14114,
+          "sha256": "859035a1ba09211f6a2e352c49551b7bbbc4b9bb4cc9c989e37f29447e87856d",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage60-listening-hub.js",
+          "size_bytes": 80054,
+          "sha256": "ff7e5effc21354561adc6003190ecf00e5283855c2447ef9e23dfd357958b7fd",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage65-reading-studio.js",
+          "size_bytes": 39850,
+          "sha256": "65f3879e22a56a08f87af853c06678ae4b299058c809fd465260f7be2732476f",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage66-speaking-studio.js",
+          "size_bytes": 29572,
+          "sha256": "e6804c5b3d62c3e3045c3dafe695635ffaab507480dbeec5dd26d89f3c7fd104",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage69-resource-intelligence.js",
+          "size_bytes": 17194,
+          "sha256": "538828bf6709775b07832ceddd04c493a0a2ca773ac7a0665146b0511143f10e",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage70-reading-intelligence.js",
+          "size_bytes": 20176,
+          "sha256": "befb892c3842f59ce0260193f3c804c4f065d7cbf0fcff5e97232152d6408615",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage71-listening-intelligence.js",
+          "size_bytes": 31186,
+          "sha256": "8133ea0f07286f13b9c7817b1e6f9f18c5f8a29672a3a1b9656deb03ff722cc0",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage72-speaking-intelligence.js",
+          "size_bytes": 32959,
+          "sha256": "560a667d04fad5bf2ab6f2db4126bb3f8759a29f76585c7b805966400bb4c67a",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage73-writing-task1.js",
+          "size_bytes": 4392,
+          "sha256": "74e8fa4a5139e5f264bf08096bff11c57398668b0c09810a94a6a84ef969139e",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage74-writing-task2.js",
+          "size_bytes": 5643,
+          "sha256": "746e232adf0952231aa405ca5a29a8351e86cb2998d16b7f991651536e5afe0a",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage75-unified-focus.js",
+          "size_bytes": 35995,
+          "sha256": "f3006fecd84076f00794b6da3402e1cc2b19d06aa7ff69f1526ac316953db116",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage77-integrity-guard.js",
+          "size_bytes": 6343,
+          "sha256": "acec6f79b6f27ecbbe23e2102c64a676dda12762329f3345ef835d125f34ca4f",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage78-curriculum-route.js",
+          "size_bytes": 6945,
+          "sha256": "295e1c6367796251c9833ef67439fb580eaa71449d5115dbc816ae518fc05c76",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage79-reading-source-bridge.js",
+          "size_bytes": 7998,
+          "sha256": "f1aca6940d7b318bc7b0bb8380ea24ec310f46917b422fced1468dd38b942f79",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage80-reading-studio.js",
+          "size_bytes": 18576,
+          "sha256": "24743937a1c3e46689297f9a93b4c9fd55b41444e324e161643c5f0862916356",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage81-listening-source-bridge.js",
+          "size_bytes": 2999,
+          "sha256": "4b3aeb28458865f5385f7bf7a363cb8cd6b5f0cfcc0866c692ed98c2d20e2250",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage82-listening-studio.js",
+          "size_bytes": 28890,
+          "sha256": "d3bb0347595a483520c4aaa011ec542576b014de487b4451c85f16ae85c5fa16",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage83-speaking-source-bridge.js",
+          "size_bytes": 1849,
+          "sha256": "3c278db6e6d93d2b35a41264f65f4a599e74a1a5c8353e1a8be29288f8838a56",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage84-speaking-studio.js",
+          "size_bytes": 34569,
+          "sha256": "f33864a874bf9981bcc0b53cb55fb3660f290007722a5eb71b69b6dfb60f8dd7",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage85-writing-source-bridge.js",
+          "size_bytes": 3960,
+          "sha256": "0ac6178307c92da43f81ec6138dfd297eec4cb6ccddadbf177d0dc0bffdc04c2",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage86-writing-studio.js",
+          "size_bytes": 35840,
+          "sha256": "4b0da50c0dd34f2326c5778f30dbf6fb116e3f9ed5ee8eaebe9f80a5407c6b16",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage87-writing-assessment.js",
+          "size_bytes": 20059,
+          "sha256": "75008643c6ff3505661745a0e80a9a0ad50b48ec54517fd96544bf6268a8f42c",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage88-vocabulary-master.js",
+          "size_bytes": 16813,
+          "sha256": "0582c538c77f6b0f08ad4833db47153527e277547ae81e33fa04898c29a479a8",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage89-fsrs-scheduler.js",
+          "size_bytes": 13719,
+          "sha256": "09b94d4c4f32b7cc2558e7bfca0882b1b85ff6ed9ebd91be01bad34d525802ce",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage90-learning-loop.js",
+          "size_bytes": 21316,
+          "sha256": "0efae28436174deeef3202bbd666d0a2c926126ec60b2f2b1510fe8d8a4c8ad3",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage91-production-hardening.js",
+          "size_bytes": 5421,
+          "sha256": "7b6cac5ee9293df0c6aba4e1d70e12ca6ff221cd44ba3c16ea43ae2bec8df79e",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage92-final-release.js",
+          "size_bytes": 2986,
+          "sha256": "2a596e2e459b9a1c9a633b3476a02491521ea78a7b844b046a5c62ecf7161640",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage95-storage.js",
+          "size_bytes": 22497,
+          "sha256": "d08638e3d3294bfb3a4b38ea8ac4c18a820afdde6b7da70a921f809275b72523",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage97-computer-mode.js",
+          "size_bytes": 57176,
+          "sha256": "422d7eb961772e6cf0f6e28e5b2b874cbb3c881d63278b731bde93e3cd721d80",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage98-listening-mock-voice.js",
+          "size_bytes": 52176,
+          "sha256": "10533809c2af8b57f394c59363be3b6852700495529a65083bb64d0738ce173a",
+          "mode": 420
+        },
+        {
+          "path": "assets/js/stages/stage99-speaking-mock.js",
+          "size_bytes": 71319,
+          "sha256": "be1dfb02f1f8394beef40132914f061155d252a61a80520c16c4f626bb042fbd",
+          "mode": 420
+        }
+      ]
+    },
+    "css": {
+      "archive": "archives/source-css.tar.gz",
+      "archive_size_bytes": 80266,
+      "archive_sha256": "946d9e6847c79ac5d630cbe0a2bed3c43f92431563527d2eb4f88286dba04a7e",
+      "file_count": 49,
+      "uncompressed_bytes": 404475,
+      "files": [
+        {
+          "path": "assets/css/app-core.css",
+          "size_bytes": 89453,
+          "sha256": "076c184f2cc6fd7076efcc31568d96c16b1a811d2cd831b3a8aaecfd1449700b",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage100-full-mock.css",
+          "size_bytes": 10766,
+          "sha256": "35f20ff457a1133f3a3765fa5e2cd8f65c7e0e401aba135d101ae224ced90c1f",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage101-mock-diagnostic.css",
+          "size_bytes": 8387,
+          "sha256": "7429d1a686eac758c5f64de52476f8be7afef9bb67406276c3d05ac0ab1755fd",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage102-mock-progress.css",
+          "size_bytes": 7759,
+          "sha256": "569a72e6fb30e25715b1988814906692e919b874121781c53e88fbb4b1dfbedc",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage103-acl-collocation.css",
+          "size_bytes": 9542,
+          "sha256": "56e04b8413a69277db06a73400e7212f4d3b181aba3c2b18ac4234210e3001d3",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage105-writing-guardrails.css",
+          "size_bytes": 3052,
+          "sha256": "ae595aa39d4b7d2df56a5d2de26ea277e5af9c4cb542ff698e0aa3e325c34a72",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage106-ai-writing-scoring.css",
+          "size_bytes": 5647,
+          "sha256": "34312fff9b2a2e94b8148ee242ee6d7e5230e24cf1f2dd6f9c0b4b88e00a903a",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage107-writing-revision.css",
+          "size_bytes": 7516,
+          "sha256": "ded2be740deae79dc7351ffa6b96ac38b705c7e3cf17f66a03ca70c072a3dfbe",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage108-speaking-exam-mode.css",
+          "size_bytes": 1807,
+          "sha256": "6b63a21903eddbcacf3aafc996462c8ca657668d5f37632f0e4470e224da2c87",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage109-speaking-intelligence.css",
+          "size_bytes": 5451,
+          "sha256": "b4df9be22b24aa8cb3d3d96edeb2160448299e7fa5fbbbfd698a345b288a8a25",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage110-weekly-mentor-review.css",
+          "size_bytes": 5382,
+          "sha256": "fef8a4b772950a1ad7a30c99e08bdf584e5691d042c867c55ce44fde0d44fe6c",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage112-source-audio-import.css",
+          "size_bytes": 3037,
+          "sha256": "d5263313d02b5b86b3f27070d9b1b4d52d2e1bbe0505fe4e05ac845818555dcd",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage113-writing-calibration.css",
+          "size_bytes": 2907,
+          "sha256": "88085d32dff88a8196b3158a22f7acb9799fc6310197eeebbb18a3ed5f517829",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage115-vocabulary-intelligence.css",
+          "size_bytes": 9613,
+          "sha256": "f34e2c7e52824d637cc3ba61eecf2576420a7eb6bf4e93bab1785ee634f154ab",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage116-accessibility-ux.css",
+          "size_bytes": 1978,
+          "sha256": "fda02c201d2195c9902042b5124bb82317a09a5d31ac792bbe89bf35d5c64823",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage40-50.css",
+          "size_bytes": 14217,
+          "sha256": "7c57b07e4b658a3eaadef8014dc06bf01bb2d7f1b088cef49423e63cc40a411c",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage51.css",
+          "size_bytes": 12207,
+          "sha256": "00fbe4a4e1aff8fe686c0f9459015315e3127d78b1362cd438e286880e274a84",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage56.css",
+          "size_bytes": 2818,
+          "sha256": "6fedcd6cd9626f2390e05f1fe29552ee0f6fe0496862f3131fcae85c8b8d2e0b",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage58.css",
+          "size_bytes": 12105,
+          "sha256": "b9f73131f5fd7aeb0eec0d08b6c3263c1b84f5f4cececd09b003c80c0a1409a6",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage59-scoring.css",
+          "size_bytes": 3498,
+          "sha256": "9937f2c40cd1e308f1fbac3cdaa7ab8a883b5eb21c69d7ea6276d9ccfb300de4",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage60-listening.css",
+          "size_bytes": 13685,
+          "sha256": "94602d22a6312558e13574034d9b3d00124bc45c81f6285e10844c499bf9a245",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage64-curriculum.css",
+          "size_bytes": 1412,
+          "sha256": "b8de99681024248faeb57daaf588ec62589742f0e191e7ed0927e01190c32bc0",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage65-reading.css",
+          "size_bytes": 6503,
+          "sha256": "b51cbaced8a8d34a924a6d54cdc6529bb6230db9d1fffafaed2680ed8afc5de9",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage66-speaking.css",
+          "size_bytes": 5142,
+          "sha256": "aa43da5cccc2dbb0391697aacb600400405001463c70cde0781abc88e8241615",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage67-task1.css",
+          "size_bytes": 5082,
+          "sha256": "639b8edd94dd7e7e9fe9ccc450dc8c436e31d345222d32030cb5a5c6138adead",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage68-task2.css",
+          "size_bytes": 4934,
+          "sha256": "0176b2864d3efea3c1800b33592c6a2b23f39d35334d6bd9f6511164569f0980",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage69-resource-intelligence.css",
+          "size_bytes": 6243,
+          "sha256": "72c75a0f1de17d1d338e158998ac0e1ef5c06dfd9a2f3d7aa5302110f16c1099",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage70-reading-intelligence.css",
+          "size_bytes": 7151,
+          "sha256": "5ef6a9b183b83b9a0c9e40f3ab88817fd20f5506a04ea5f1995e995060cd4010",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage71-listening-intelligence.css",
+          "size_bytes": 12456,
+          "sha256": "c32f332b8a0b5a2d6fdaff1a8c3da0eff40f4787439706c7b1650de998622cfa",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage72-speaking-intelligence.css",
+          "size_bytes": 6462,
+          "sha256": "3d2862da9d5bb3f8d5e245c77bf4e2be4ae41e0b25885c0445089a304e2ddf9f",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage73-task1-ultimate.css",
+          "size_bytes": 2644,
+          "sha256": "aa372ac8c1a1efe072635b5fe92a8d91627d38bd90cca148f890c5d4a2b95844",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage74-task2-ultimate.css",
+          "size_bytes": 1818,
+          "sha256": "4b7641d58dda728664e1c3029f0f0b3cfe23977403f8986aa9ca54861c0fafdd",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage75-unified-focus.css",
+          "size_bytes": 9336,
+          "sha256": "ff58ac551e4c72f488e58a925695890da962770f56051337721748e9d2673e37",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage78-curriculum.css",
+          "size_bytes": 3444,
+          "sha256": "4d739a816fd8cc07bf924ccee892787f0d377f21482d1a2aa784c40386f73cb2",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage79-reading-source-bridge.css",
+          "size_bytes": 2495,
+          "sha256": "d3feb9a2027003ad0879af6fc23d88bc9c722f2f9c96f4fe1ec71f9a162edf6e",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage80-reading-studio.css",
+          "size_bytes": 6701,
+          "sha256": "083396b1a1682a260826f1eeb761ed7f8e1091e4194c48ec3dba9e07ccf492b5",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage81-listening-source-bridge.css",
+          "size_bytes": 268,
+          "sha256": "1a66011302fe62e493b5bfb38ae6a3f509ebc6e06fcd4256acfbee3102852e51",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage82-listening-studio.css",
+          "size_bytes": 10130,
+          "sha256": "623ab3c21d55b633cdc82d43beca7c74808119fa52e7b9b112cf5d95549d5071",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage84-speaking-studio.css",
+          "size_bytes": 7522,
+          "sha256": "eb508632e941b320eb594909d94c1e2318d4a4df76d59417d62004ca5bc40f07",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage85-writing-source-bridge.css",
+          "size_bytes": 356,
+          "sha256": "c5f5174fc1141caee1f95fdfc5446cbde6d58ddcddc1b4affe91c7c0f660fbc7",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage86-writing-studio.css",
+          "size_bytes": 9621,
+          "sha256": "7b5d57660fd50d2d359e356e750562244c0e8d19b0eec5202f5ee88c18470458",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage87-writing-assessment.css",
+          "size_bytes": 2498,
+          "sha256": "fb34729c268d97f58a130353027d64d6af117f54b2da01e07362a99268a59010",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage88-vocabulary-master.css",
+          "size_bytes": 4170,
+          "sha256": "d02ffe86b98fb4705ed5b4a8168cf88e2d424aacd524c155f08a05faf84b6b39",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage89-90-learning-loop.css",
+          "size_bytes": 5879,
+          "sha256": "1ebc4745c8669436c1b102390cc5f06ee4f73ee926798a1ff68fa75d18a03c7b",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage91-92-final-goat.css",
+          "size_bytes": 374,
+          "sha256": "0209d29f21c49980b165073ec9a8e9e35bc2500e49ae1a5201f0479f283695e3",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage96-lazy-data.css",
+          "size_bytes": 1520,
+          "sha256": "2b014cf96dd595fe5630a5e18de820c04f171d6929490bafa08578abdbdbd570",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage97-computer-mode.css",
+          "size_bytes": 21860,
+          "sha256": "d9998c88b41825a4af6362db073f6ccf7478869f5051115cefe7690f4da9737e",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage98-listening-mock-voice.css",
+          "size_bytes": 13689,
+          "sha256": "86d62726a1ed1992729f4c64c114d4cf2ba7df413e99951dde07b460c8eac2ca",
+          "mode": 420
+        },
+        {
+          "path": "assets/css/stage99-speaking-mock.css",
+          "size_bytes": 13938,
+          "sha256": "258a486219e98479347f2f1dda992ab098e97f446150cd3d9e422884a8f7ab31",
+          "mode": 420
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "purpose": "Lossless inactive preservation of the Stage9 two-workflow deployment source after consolidation into the single active ci.yml workflow.",
+  "original_path": ".github/workflows/deploy.yml",
+  "preserved_path": "archives/legacy-deploy-workflow.yml.disabled",
+  "size_bytes": 3875,
+  "sha256": "7d26b401d5d1a62f9e9b0982ee2f8055a0958f4c579d3861896f0f20f21b7ad1",
+  "active_workflow_replacement": ".github/workflows/ci.yml",
+  "active_workflows": [
+    ".github/workflows/ci.yml"
+  ]
+}

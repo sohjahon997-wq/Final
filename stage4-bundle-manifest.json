@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "purpose": "Stage 4 runtime source-to-bundle map. IIFE modules execute individually on demand.",
+  "execution_model": "factory-per-source",
+  "source_count": 102,
+  "javascript_source_count": 53,
+  "shell_css_source_count": 44,
+  "lazy_css_source_count": 5,
+  "bundles": {
+    "assets/js/bundles/core-data.bundle.js": {
+      "group": "core-data",
+      "size_bytes": 68109,
+      "sha256": "12f15f2c7a1c7abdf227b78501ee69a5f195bea2ba03ee83ddff12d3211b77b2",
+      "integrity": "sha256-EvFfLHocer3yJ7eFAe5ppfGVvqK6A+6D3f8S0yEbd7I=",
+      "source_count": 4,
+      "sources": [
+        {
+          "path": "assets/js/stages/stage95-storage.js",
+          "size_bytes": 22497,
+          "sha256": "d08638e3d3294bfb3a4b38ea8ac4c18a820afdde6b7da70a921f809275b72523"
+        },
+        {
+          "path": "assets/js/core/stage96-data-loader.js",
+          "size_bytes": 14714,
+          "sha256": "094bad212fd011e392d497fc4d8692eb517c2ad111df74571df5ab5cdac24b11"
+        },
+        {
+          "path": "assets/js/core/vocabulary-shard-loader.js",
+          "size_bytes": 20549,
+          "sha256": "8bcc7a6798f4dbd4b38a0431998eb62392b8059b88028de7ca65deaeb374a540"
+        },
+        {
+          "path": "assets/js/core/learning-intelligence-contract.js",
+          "size_bytes": 9645,
+          "sha256": "7c29aecae5b47d1b36f42d74fdbca8443806718875a66179bcbcbbbda269a866"
+        }
+      ]
+    },
+    "assets/js/bundles/compat-layer.bundle.js": {
+      "group": "compat-layer",
+      "size_bytes": 44026,
+      "sha256": "b3fa0f4a72fbd1cce6916fd3a61c6dc4352c7728b0c15cc3bde3ac2f80fa3e3e",
+      "integrity": "sha256-s/oPSnL70czmkW/TphxtxDUsdyiwwVzDveOsL4D6Pj4=",
+      "source_count": 3,
+      "sources": [
+        {
+          "path": "assets/js/compat/stage119-vocabulary-search-compat.js",
+          "size_bytes": 7806,
+          "sha256": "077b0f9d5550c1f557c8a4aef313d706f9c12b7d90b2b69ad0d237663e21387c"
+        },
+        {
+          "path": "assets/js/compat/stage119-pwa-tools.js",
+          "size_bytes": 12210,
+          "sha256": "6c204d93c3495676aa5c497e0a336d210378a0d485cd4284c776ac1fd10e91de"
+        },
+        {
+          "path": "assets/js/modules/backup-manager.js",
+          "size_bytes": 23398,
+          "sha256": "7173fce252b3a3e9a8d4d1f08a1723f157f676884d1d4229d5af916b0ad4ba90"
+        }
+      ]
+    },
+    "assets/js/bundles/foundation.bundle.js": {
+      "group": "foundation",
+      "size_bytes": 228102,
+      "sha256": "4748ca2bd78087c64553b0f839808efe2fd4934158c17d2a4835548c58a5b494",
+      "integrity": "sha256-R0jKK9eAh8ZFU7D4OYCO/i/Uk0FYwX0qSDVUjFiltJQ=",
+      "source_count": 5,
+      "sources": [
+        {
+          "path": "assets/js/stages/stage59-scoring-engine.js",
+          "size_bytes": 14114,
+          "sha256": "859035a1ba09211f6a2e352c49551b7bbbc4b9bb4cc9c989e37f29447e87856d"
+        },
+        {
+          "path": "assets/js/stages/stage58-adaptive.js",
+          "size_bytes": 63704,
+          "sha256": "a08473e830fb1950163822bd9c8d5862fc76a9594a20501f581c64c023302642"
+        },
+        {
+          "path": "assets/js/stages/stage60-listening-hub.js",
+          "size_bytes": 80054,
+          "sha256": "ff7e5effc21354561adc6003190ecf00e5283855c2447ef9e23dfd357958b7fd"
+        },
+        {
+          "path": "assets/js/stages/stage65-reading-studio.js",
+          "size_bytes": 39850,
+          "sha256": "65f3879e22a56a08f87af853c06678ae4b299058c809fd465260f7be2732476f"
+        },
+        {
+          "path": "assets/js/stages/stage66-speaking-studio.js",
+          "size_bytes": 29572,
+          "sha256": "e6804c5b3d62c3e3045c3dafe695635ffaab507480dbeec5dd26d89f3c7fd104"
+        }
+      ]
+    },
+    "assets/js/bundles/intelligence.bundle.js": {
+      "group": "intelligence",
+      "size_bytes": 162085,
+      "sha256": "4b01a71701a18964153744a2f421b0f86088770dcc22354578c08c4d9994d65d",
+      "integrity": "sha256-SwGnFwGhiWQVN0Si9CGw+GCIdw3MIjVFeMCMTZmU1l0=",
+      "source_count": 9,
+      "sources": [
+        {
+          "path": "assets/js/stages/stage69-resource-intelligence.js",
+          "size_bytes": 17194,
+          "sha256": "538828bf6709775b07832ceddd04c493a0a2ca773ac7a0665146b0511143f10e"
+        },
+        {
+          "path": "assets/js/stages/stage70-reading-intelligence.js",
+          "size_bytes": 20176,
+          "sha256": "befb892c3842f59ce0260193f3c804c4f065d7cbf0fcff5e97232152d6408615"
+        },
+        {
+          "path": "assets/js/stages/stage71-listening-intelligence.js",
+          "size_bytes": 31186,
+          "sha256": "8133ea0f07286f13b9c7817b1e6f9f18c5f8a29672a3a1b9656deb03ff722cc0"
+        },
+        {
+          "path": "assets/js/stages/stage72-speaking-intelligence.js",
+          "size_bytes": 32959,
+          "sha256": "560a667d04fad5bf2ab6f2db4126bb3f8759a29f76585c7b805966400bb4c67a"
+        },
+        {
+          "path": "assets/js/stages/stage73-writing-task1.js",
+          "size_bytes": 4392,
+          "sha256": "74e8fa4a5139e5f264bf08096bff11c57398668b0c09810a94a6a84ef969139e"
+        },
+        {
+          "path": "assets/js/stages/stage74-writing-task2.js",
+          "size_bytes": 5643,
+          "sha256": "746e232adf0952231aa405ca5a29a8351e86cb2998d16b7f991651536e5afe0a"
+        },
+        {
+          "path": "assets/js/stages/stage75-unified-focus.js",
+          "size_bytes": 35995,
+          "sha256": "f3006fecd84076f00794b6da3402e1cc2b19d06aa7ff69f1526ac316953db116"
+        },
+        {
+          "path": "assets/js/stages/stage77-integrity-guard.js",
+          "size_bytes": 6343,
+          "sha256": "acec6f79b6f27ecbbe23e2102c64a676dda12762329f3345ef835d125f34ca4f"
+        },
+        {
+          "path": "assets/js/stages/stage78-curriculum-route.js",
+          "size_bytes": 6945,
+          "sha256": "295e1c6367796251c9833ef67439fb580eaa71449d5115dbc816ae518fc05c76"
+        }
+      ]
+    },
+    "assets/js/bundles/studios.bundle.js": {
+      "group": "studios",
+      "size_bytes": 169245,
+      "sha256": "d83f8c92d34320b7bc014811843f9b1344380acfdcd0ca6a13cf246a333b8251",
+      "integrity": "sha256-2D+MktNDILe8AUgRhD+bE0Q4Cs/c0MpqE88kajM7glE=",
+      "source_count": 10,
+      "sources": [
+        {
+          "path": "assets/js/stages/stage79-reading-source-bridge.js",
+          "size_bytes": 7998,
+          "sha256": "f1aca6940d7b318bc7b0bb8380ea24ec310f46917b422fced1468dd38b942f79"
+        },
+        {
+          "path": "assets/js/stages/stage80-reading-studio.js",
+          "size_bytes": 18576,
+          "sha256": "24743937a1c3e46689297f9a93b4c9fd55b41444e324e161643c5f0862916356"
+        },
+        {
+          "path": "assets/js/stages/stage81-listening-source-bridge.js",
+          "size_bytes": 2999,
+          "sha256": "4b3aeb28458865f5385f7bf7a363cb8cd6b5f0cfcc0866c692ed98c2d20e2250"
+        },
+        {
+          "path": "assets/js/stages/stage82-listening-studio.js",
+          "size_bytes": 28890,
+          "sha256": "d3bb0347595a483520c4aaa011ec542576b014de487b4451c85f16ae85c5fa16"
+        },
+        {
+          "path": "assets/js/stages/stage112-source-audio-import.js",
+          "size_bytes": 13139,
+          "sha256": "98a36060a3bd88305a9f9e7c5d8e8a67b86999f4b6039c67cf4ec86065a86502"
+        },
+        {
+          "path": "assets/js/stages/stage83-speaking-source-bridge.js",
+          "size_bytes": 1849,
+          "sha256": "3c278db6e6d93d2b35a41264f65f4a599e74a1a5c8353e1a8be29288f8838a56"
+        },
+        {
+          "path": "assets/js/stages/stage84-speaking-studio.js",
+          "size_bytes": 34569,
+          "sha256": "f33864a874bf9981bcc0b53cb55fb3660f290007722a5eb71b69b6dfb60f8dd7"
+        },
+        {
+          "path": "assets/js/stages/stage85-writing-source-bridge.js",
+          "size_bytes": 3960,
+          "sha256": "0ac6178307c92da43f81ec6138dfd297eec4cb6ccddadbf177d0dc0bffdc04c2"
+        },
+        {
+          "path": "assets/js/stages/stage86-writing-studio.js",
+          "size_bytes": 35840,
+          "sha256": "4b0da50c0dd34f2326c5778f30dbf6fb116e3f9ed5ee8eaebe9f80a5407c6b16"
+        },
+        {
+          "path": "assets/js/stages/stage87-writing-assessment.js",
+          "size_bytes": 20059,
+          "sha256": "75008643c6ff3505661745a0e80a9a0ad50b48ec54517fd96544bf6268a8f42c"
+        }
+      ]
+    },
+    "assets/js/bundles/assessment.bundle.js": {
+      "group": "assessment",
+      "size_bytes": 327250,
+      "sha256": "c7ded4d38323975d08c00f51a08d3aeae419aba779c17dbe63fd06f4920e945b",
+      "integrity": "sha256-x97U04Mjl10IwA9RoI066uQZq6d5wX2+Y/0G9JIOlFs=",
+      "source_count": 11,
+      "sources": [
+        {
+          "path": "assets/js/stages/stage103-acl-collocation.js",
+          "size_bytes": 40654,
+          "sha256": "402a50fe2c181b05795f8d52e7ca0288c5bad9766f8b08c3293bd38cd395c71b"
+        },
+        {
+          "path": "assets/js/stages/stage104-fsrs-study-plan.js",
+          "size_bytes": 12178,
+          "sha256": "32d83b89f80058bcd7ef82399b24a77fffb2938bcc7bb25cb03bcb900dc9c6e5"
+        },
+        {
+          "path": "assets/js/stages/stage105-writing-guardrails.js",
+          "size_bytes": 18397,
+          "sha256": "8ae933fe5e55b0e6dc6fbe4a14a53900d0d7f9e495a2bd18341b96e35a64d832"
+        },
+        {
+          "path": "assets/js/stages/stage106-ai-writing-scoring.js",
+          "size_bytes": 29694,
+          "sha256": "82a8f2549dfe26b96b5de5c9481ee3a91f1c03f41a73930394dcf5fee876c361"
+        },
+        {
+          "path": "assets/js/stages/stage107-writing-revision.js",
+          "size_bytes": 51528,
+          "sha256": "60e714210db160f68d81628d29f337821bee2cf7cf4b3176b2e3941cb8327d67"
+        },
+        {
+          "path": "assets/js/stages/stage108-speaking-exam-mode.js",
+          "size_bytes": 2014,
+          "sha256": "70d6a9c114db269afdd28f748490349690e9f956532514e1ddf1156586a0a7c7"
+        },
+        {
+          "path": "assets/js/stages/stage109-speaking-intelligence.js",
+          "size_bytes": 51289,
+          "sha256": "9846efc89f48ad20771a957889a4ec3e7435269cb96c1d069b3cfc48800ba1f1"
+        },
+        {
+          "path": "assets/js/stages/stage110-weekly-mentor-review.js",
+          "size_bytes": 54453,
+          "sha256": "69c7f4292e25f027e469bef361af7063e0fb2e3bd7fd5f67bd5b0213c4368c28"
+        },
+        {
+          "path": "assets/js/stages/stage113-writing-calibration.js",
+          "size_bytes": 14239,
+          "sha256": "32f0c37ace2bbee1c9d409a0a34d23c57cd660fa378170d32161f2d42d6e4e98"
+        },
+        {
+          "path": "assets/js/stages/stage115-vocabulary-intelligence.js",
+          "size_bytes": 48081,
+          "sha256": "28e9a4dad10111d7f1647307223f586eb79ca02fe6c4ca797c4badc4b9ad74c3"
+        },
+        {
+          "path": "assets/js/stages/stage116-platform-optimization.js",
+          "size_bytes": 3234,
+          "sha256": "9ecc25032e0426b99f559e7f1397cdb9a31051596199976e601d1734061822a7"
+        }
+      ]
+    },
+    "assets/js/bundles/learning-loop.bundle.js": {
+      "group": "learning-loop",
+      "size_bytes": 132499,
+      "sha256": "ef8645c872a2d9f6d1ad309bcc3d3ab61574572a274cf2562cb3b098fbe395db",
+      "integrity": "sha256-74ZFyHKi2fbRrTCbzD06thV0VyonTPJWLLOwmPvjlds=",
+      "source_count": 6,
+      "sources": [
+        {
+          "path": "assets/js/stages/stage88-vocabulary-master.js",
+          "size_bytes": 16813,
+          "sha256": "0582c538c77f6b0f08ad4833db47153527e277547ae81e33fa04898c29a479a8"
+        },
+        {
+          "path": "assets/js/stages/stage89-fsrs-scheduler.js",
+          "size_bytes": 13719,
+          "sha256": "09b94d4c4f32b7cc2558e7bfca0882b1b85ff6ed9ebd91be01bad34d525802ce"
+        },
+        {
+          "path": "assets/js/stages/stage90-learning-loop.js",
+          "size_bytes": 21316,
+          "sha256": "0efae28436174deeef3202bbd666d0a2c926126ec60b2f2b1510fe8d8a4c8ad3"
+        },
+        {
+          "path": "assets/js/stages/stage91-production-hardening.js",
+          "size_bytes": 5421,
+          "sha256": "7b6cac5ee9293df0c6aba4e1d70e12ca6ff221cd44ba3c16ea43ae2bec8df79e"
+        },
+        {
+          "path": "assets/js/stages/stage92-final-release.js",
+          "size_bytes": 2986,
+          "sha256": "2a596e2e459b9a1c9a633b3476a02491521ea78a7b844b046a5c62ecf7161640"
+        },
+        {
+          "path": "assets/js/stages/stage99-speaking-mock.js",
+          "size_bytes": 71319,
+          "sha256": "be1dfb02f1f8394beef40132914f061155d252a61a80520c16c4f626bb042fbd"
+        }
+      ]
+    },
+    "assets/js/bundles/mock-tools.bundle.js": {
+      "group": "mock-tools",
+      "size_bytes": 219104,
+      "sha256": "127f609ddca68f60263c31ee379c4cc0c9ba62dd23005a8f0d8d0add52db1c28",
+      "integrity": "sha256-En9gndymj2AmPDHuN5xMwMm6Yt0jAFqPDY0K3VLbHCg=",
+      "source_count": 5,
+      "sources": [
+        {
+          "path": "assets/js/stages/stage97-computer-mode.js",
+          "size_bytes": 57176,
+          "sha256": "422d7eb961772e6cf0f6e28e5b2b874cbb3c881d63278b731bde93e3cd721d80"
+        },
+        {
+          "path": "assets/js/stages/stage98-listening-mock-voice.js",
+          "size_bytes": 52176,
+          "sha256": "10533809c2af8b57f394c59363be3b6852700495529a65083bb64d0738ce173a"
+        },
+        {
+          "path": "assets/js/stages/stage100-full-mock.js",
+          "size_bytes": 43758,
+          "sha256": "34030f01f8419f63af2be1236e210c498c053fa581d476893d3099a95ea29fa7"
+        },
+        {
+          "path": "assets/js/stages/stage101-mock-diagnostic.js",
+          "size_bytes": 34878,
+          "sha256": "1e97e240644aac4b3003ebc95af25489475c73fe67c01e1fee993c2051c2d952"
+        },
+        {
+          "path": "assets/js/stages/stage102-mock-progress-timeline.js",
+          "size_bytes": 30290,
+          "sha256": "6d2a9a64649d3874bc3a24eea7160aeecb2f4f38ac558d077a28bcd4f78cff7d"
+        }
+      ]
+    }
+  },
+  "source_to_bundle": {
+    "assets/js/stages/stage95-storage.js": "assets/js/bundles/core-data.bundle.js",
+    "assets/js/core/stage96-data-loader.js": "assets/js/bundles/core-data.bundle.js",
+    "assets/js/core/vocabulary-shard-loader.js": "assets/js/bundles/core-data.bundle.js",
+    "assets/js/core/learning-intelligence-contract.js": "assets/js/bundles/core-data.bundle.js",
+    "assets/js/compat/stage119-vocabulary-search-compat.js": "assets/js/bundles/compat-layer.bundle.js",
+    "assets/js/compat/stage119-pwa-tools.js": "assets/js/bundles/compat-layer.bundle.js",
+    "assets/js/modules/backup-manager.js": "assets/js/bundles/compat-layer.bundle.js",
+    "assets/js/stages/stage59-scoring-engine.js": "assets/js/bundles/foundation.bundle.js",
+    "assets/js/stages/stage58-adaptive.js": "assets/js/bundles/foundation.bundle.js",
+    "assets/js/stages/stage60-listening-hub.js": "assets/js/bundles/foundation.bundle.js",
+    "assets/js/stages/stage65-reading-studio.js": "assets/js/bundles/foundation.bundle.js",
+    "assets/js/stages/stage66-speaking-studio.js": "assets/js/bundles/foundation.bundle.js",
+    "assets/js/stages/stage69-resource-intelligence.js": "assets/js/bundles/intelligence.bundle.js",
+    "assets/js/stages/stage70-reading-intelligence.js": "assets/js/bundles/intelligence.bundle.js",
+    "assets/js/stages/stage71-listening-intelligence.js": "assets/js/bundles/intelligence.bundle.js",
+    "assets/js/stages/stage72-speaking-intelligence.js": "assets/js/bundles/intelligence.bundle.js",
+    "assets/js/stages/stage73-writing-task1.js": "assets/js/bundles/intelligence.bundle.js",
+    "assets/js/stages/stage74-writing-task2.js": "assets/js/bundles/intelligence.bundle.js",
+    "assets/js/stages/stage75-unified-focus.js": "assets/js/bundles/intelligence.bundle.js",
+    "assets/js/stages/stage77-integrity-guard.js": "assets/js/bundles/intelligence.bundle.js",
+    "assets/js/stages/stage78-curriculum-route.js": "assets/js/bundles/intelligence.bundle.js",
+    "assets/js/stages/stage79-reading-source-bridge.js": "assets/js/bundles/studios.bundle.js",
+    "assets/js/stages/stage80-reading-studio.js": "assets/js/bundles/studios.bundle.js",
+    "assets/js/stages/stage81-listening-source-bridge.js": "assets/js/bundles/studios.bundle.js",
+    "assets/js/stages/stage82-listening-studio.js": "assets/js/bundles/studios.bundle.js",
+    "assets/js/stages/stage112-source-audio-import.js": "assets/js/bundles/studios.bundle.js",
+    "assets/js/stages/stage83-speaking-source-bridge.js": "assets/js/bundles/studios.bundle.js",
+    "assets/js/stages/stage84-speaking-studio.js": "assets/js/bundles/studios.bundle.js",
+    "assets/js/stages/stage85-writing-source-bridge.js": "assets/js/bundles/studios.bundle.js",
+    "assets/js/stages/stage86-writing-studio.js": "assets/js/bundles/studios.bundle.js",
+    "assets/js/stages/stage87-writing-assessment.js": "assets/js/bundles/studios.bundle.js",
+    "assets/js/stages/stage103-acl-collocation.js": "assets/js/bundles/assessment.bundle.js",
+    "assets/js/stages/stage104-fsrs-study-plan.js": "assets/js/bundles/assessment.bundle.js",
+    "assets/js/stages/stage105-writing-guardrails.js": "assets/js/bundles/assessment.bundle.js",
+    "assets/js/stages/stage106-ai-writing-scoring.js": "assets/js/bundles/assessment.bundle.js",
+    "assets/js/stages/stage107-writing-revision.js": "assets/js/bundles/assessment.bundle.js",
+    "assets/js/stages/stage108-speaking-exam-mode.js": "assets/js/bundles/assessment.bundle.js",
+    "assets/js/stages/stage109-speaking-intelligence.js": "assets/js/bundles/assessment.bundle.js",
+    "assets/js/stages/stage110-weekly-mentor-review.js": "assets/js/bundles/assessment.bundle.js",
+    "assets/js/stages/stage113-writing-calibration.js": "assets/js/bundles/assessment.bundle.js",
+    "assets/js/stages/stage115-vocabulary-intelligence.js": "assets/js/bundles/assessment.bundle.js",
+    "assets/js/stages/stage116-platform-optimization.js": "assets/js/bundles/assessment.bundle.js",
+    "assets/js/stages/stage88-vocabulary-master.js": "assets/js/bundles/learning-loop.bundle.js",
+    "assets/js/stages/stage89-fsrs-scheduler.js": "assets/js/bundles/learning-loop.bundle.js",
+    "assets/js/stages/stage90-learning-loop.js": "assets/js/bundles/learning-loop.bundle.js",
+    "assets/js/stages/stage91-production-hardening.js": "assets/js/bundles/learning-loop.bundle.js",
+    "assets/js/stages/stage92-final-release.js": "assets/js/bundles/learning-loop.bundle.js",
+    "assets/js/stages/stage99-speaking-mock.js": "assets/js/bundles/learning-loop.bundle.js",
+    "assets/js/stages/stage97-computer-mode.js": "assets/js/bundles/mock-tools.bundle.js",
+    "assets/js/stages/stage98-listening-mock-voice.js": "assets/js/bundles/mock-tools.bundle.js",
+    "assets/js/stages/stage100-full-mock.js": "assets/js/bundles/mock-tools.bundle.js",
+    "assets/js/stages/stage101-mock-diagnostic.js": "assets/js/bundles/mock-tools.bundle.js",
+    "assets/js/stages/stage102-mock-progress-timeline.js": "assets/js/bundles/mock-tools.bundle.js",
+    "assets/css/stage97-computer-mode.css": "assets/css/final-goat-mock-lazy.bundle.css",
+    "assets/css/stage98-listening-mock-voice.css": "assets/css/final-goat-mock-lazy.bundle.css",
+    "assets/css/stage100-full-mock.css": "assets/css/final-goat-mock-lazy.bundle.css",
+    "assets/css/stage101-mock-diagnostic.css": "assets/css/final-goat-mock-lazy.bundle.css",
+    "assets/css/stage102-mock-progress.css": "assets/css/final-goat-mock-lazy.bundle.css",
+    "assets/css/app-core.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage40-50.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage51.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage56.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage58.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage59-scoring.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage60-listening.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage64-curriculum.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage65-reading.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage66-speaking.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage67-task1.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage68-task2.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage69-resource-intelligence.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage70-reading-intelligence.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage71-listening-intelligence.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage72-speaking-intelligence.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage73-task1-ultimate.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage74-task2-ultimate.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage75-unified-focus.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage78-curriculum.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage79-reading-source-bridge.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage80-reading-studio.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage81-listening-source-bridge.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage82-listening-studio.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage84-speaking-studio.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage85-writing-source-bridge.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage86-writing-studio.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage87-writing-assessment.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage88-vocabulary-master.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage89-90-learning-loop.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage91-92-final-goat.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage96-lazy-data.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage99-speaking-mock.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage103-acl-collocation.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage115-vocabulary-intelligence.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage116-accessibility-ux.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage105-writing-guardrails.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage106-ai-writing-scoring.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage107-writing-revision.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage108-speaking-exam-mode.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage109-speaking-intelligence.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage110-weekly-mentor-review.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage113-writing-calibration.css": "assets/css/final-goat-shell.bundle.css",
+    "assets/css/stage112-source-audio-import.css": "assets/css/final-goat-shell.bundle.css"
+  }
+}

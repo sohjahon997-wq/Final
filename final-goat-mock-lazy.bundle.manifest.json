@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "purpose": "One demand-loaded Mock/Computer-mode stylesheet; exact source order preserved.",
+  "order_preserved": true,
+  "source_count": 5,
+  "sources": [
+    {
+      "path": "assets/css/stage97-computer-mode.css",
+      "size_bytes": 21860,
+      "sha256": "d9998c88b41825a4af6362db073f6ccf7478869f5051115cefe7690f4da9737e"
+    },
+    {
+      "path": "assets/css/stage98-listening-mock-voice.css",
+      "size_bytes": 13689,
+      "sha256": "86d62726a1ed1992729f4c64c114d4cf2ba7df413e99951dde07b460c8eac2ca"
+    },
+    {
+      "path": "assets/css/stage100-full-mock.css",
+      "size_bytes": 10766,
+      "sha256": "35f20ff457a1133f3a3765fa5e2cd8f65c7e0e401aba135d101ae224ced90c1f"
+    },
+    {
+      "path": "assets/css/stage101-mock-diagnostic.css",
+      "size_bytes": 8387,
+      "sha256": "7429d1a686eac758c5f64de52476f8be7afef9bb67406276c3d05ac0ab1755fd"
+    },
+    {
+      "path": "assets/css/stage102-mock-progress.css",
+      "size_bytes": 7759,
+      "sha256": "569a72e6fb30e25715b1988814906692e919b874121781c53e88fbb4b1dfbedc"
+    }
+  ],
+  "bundle": {
+    "path": "assets/css/final-goat-mock-lazy.bundle.css",
+    "size_bytes": 62937,
+    "sha256": "6c9ccab27a9b69225064a146617511788627ac5640a4bffed188282fa4e19881",
+    "integrity": "sha256-bJzKsnqbaSJQZKFGYXUReIYnrFZApL/+0YgoL6ThmIE="
+  },
+  "source_total_bytes": 62461,
+  "request_model": {
+    "before": 5,
+    "after": 1
+  }
+}
