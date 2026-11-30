@@ -1,0 +1,56 @@
+{
+  "stage": 91,
+  "version": "91.0.0-production-hardening",
+  "app_release": "92.0.0-final-goat",
+  "repository_slug": "auto-detected",
+  "service_worker": {
+    "audio_cache": "ielts-boost-final-stage-audio",
+    "vocabulary_cache": "ielts-boost-final-stage-120-vocabulary-v1",
+    "update_via_cache": "none",
+    "install_strategy": "required-core-all-settled-plus-optional-best-effort",
+    "audio_strategy": "cache-per-track-on-first-successful-online-access",
+    "vocabulary_strategy": "lazy-load-and-cache-manifest-and-19-sha256-verified-shards-on-vocabulary-lab-open",
+    "weekly_data_strategy": "cache-per-week-package-on-first-request; no eager weekly package or MP3 precache",
+    "patterns_strategy": "lazy-cache-on-patterns-lab-open",
+    "mock_studio_strategy": "lazy-load-and-runtime-cache-only-on-mock-route-open",
+    "release_version": "128.0.0-stage9-portable-deployment",
+    "shell_css_strategy": "one-integrity-protected-render-blocking-bundle; source-order-and-sha256-manifest; source-stylesheets-retained-in-repository",
+    "update_policy": "user-confirmed; no automatic skipWaiting during active sessions",
+    "shell_cache_base": "ielts-boost-final-goat-stage7-shell-v2",
+    "weekly_data_cache_base": "ielts-boost-final-stage-127-weekly-data-v2",
+    "module_cache_base": "ielts-boost-final-stage-127-demand-modules-v2",
+    "cache_scope": "per-deployment-path; shared audio and vocabulary caches are immutable cross-path caches"
+  },
+  "base_path": {
+    "strategy": "derive-from-assets/js/core/deployment-config.js script URL; never bind to a repository slug",
+    "github_pages_project_sites_supported": true,
+    "github_pages_user_or_org_sites_supported": true,
+    "custom_domains_supported": true,
+    "local_root_allowed": true,
+    "manifest_paths_relative": true
+  },
+  "storage_policy": {
+    "canonical_progress_store": "ielts-boost-rebuilt-1.0",
+    "backup_format": "IELTSBoost.FullDeviceBackup",
+    "preserve_existing_progress": true,
+    "no_storage_reset_on_upgrade": true,
+    "audio_recordings_local_only": true,
+    "never_cache_personal_recordings": true
+  },
+  "runtime_capabilities": [
+    "serviceWorker",
+    "indexedDB",
+    "cacheStorage",
+    "webCrypto",
+    "mediaRecorder"
+  ],
+  "release_checks": [
+    "contract-version",
+    "manifest-scope",
+    "repository-base-path",
+    "service-worker-registration",
+    "cache-namespaces",
+    "core-storage-availability"
+  ],
+  "infrastructure_extension": "128.0.0-stage9-portable-deployment"
+}

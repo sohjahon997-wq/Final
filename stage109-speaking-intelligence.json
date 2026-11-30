@@ -1,0 +1,135 @@
+{
+  "stage": 109,
+  "release": "109.0.0-speaking-performance-intelligence",
+  "source_stage": 108,
+  "speech_sdk": {
+    "package": "microsoft-cognitiveservices-speech-sdk",
+    "version": "1.53.0",
+    "browser_bundle": "https://cdn.jsdelivr.net/npm/microsoft-cognitiveservices-speech-sdk@1.53.0/distrib/browser/microsoft.cognitiveservices.speech.sdk.bundle-min.js",
+    "lazy_loaded_only_after_cloud_consent": true
+  },
+  "cloud": {
+    "enabled": false,
+    "worker_url": "",
+    "turnstile_site_key": "",
+    "default_locale": "en-GB",
+    "allowed_locales": [
+      "en-GB",
+      "en-US"
+    ],
+    "guardian_approval_required": true,
+    "explicit_clip_upload_consent_required": true,
+    "api_key_in_browser": false,
+    "audio_passes": [
+      "speech-to-text",
+      "unscripted-pronunciation-assessment"
+    ],
+    "long_audio_continuous_threshold_seconds": 30,
+    "continuous_mode_used_for_long_audio": true,
+    "azure_prosody_locale": "en-US",
+    "azure_prosody_for_en_gb": false,
+    "guardian_approval_code_required": true
+  },
+  "local_analysis": {
+    "enabled": true,
+    "frame_ms": 20,
+    "pause_threshold_ms": 650,
+    "long_pause_threshold_ms": 1200,
+    "waveform_pause_estimate": true,
+    "local_audio_upload": false
+  },
+  "vocabulary": {
+    "acl_source": "Stage 103 learner-imported personal ACL source",
+    "awl_source": "Stage 107 learner-imported AWL source",
+    "automatic_source_creation": false,
+    "misuse_claims_from_frequency": false
+  },
+  "storage": {
+    "database": "ielts-boost-stage99-speaking-mock-audio-v1",
+    "audio_store": "clips",
+    "analysis_state_key": "stage109SpeakingIntelligence",
+    "persist_audio_copy": false,
+    "persist_analysis_locally": true
+  },
+  "assessment_policy": {
+    "ielts_band_score": false,
+    "official_examiner_claim": false,
+    "azure_output_is_assistive_only": true,
+    "accent_penalty": false
+  },
+  "public_speaking_rubric": {
+    "schema_version": 1,
+    "source_title": "IELTS Speaking Band Descriptors (public version)",
+    "source_url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf",
+    "source_note": "Paraphrased learner reference for Bands 4–9 only; Bands 0–3 are not displayed. The app does not assign IELTS band scores.",
+    "bands": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "criteria": [
+      {
+        "id": "fluency_coherence",
+        "label": "Fluency & Coherence",
+        "focus": "Javobni ravon davom ettirish, fikrlarni mantiqiy bog‘lash va mavzuni yetarlicha rivojlantirish.",
+        "cues": {
+          "4": "Ko‘p sezilarli pauza va takrorlar; asosan sodda gaplar bog‘lanadi, izchillik tez-tez uziladi.",
+          "5": "Tanish mavzularda gap davom etadi, ammo sekinlashish, o‘zini tuzatish va takrorlar ko‘p; bog‘lovchilar ortiqcha ishlatilishi mumkin.",
+          "6": "Uzoqroq gapira oladi; ba’zan takror, ikkilanish yoki o‘zini tuzatish izchillikni pasaytiradi.",
+          "7": "Fikrni ancha uzoq va izchil davom ettiradi; ba’zi til izlash pauzalari yoki takrorlar bo‘lishi mumkin.",
+          "8": "Ravon va mantiqan rivojlangan nutq; takror yoki ikkilanish kam, odatda fikrni shakllantirish bilan bog‘liq.",
+          "9": "Deyarli erkin va tabiiy oqim; takror va o‘zini tuzatish juda kam, mavzu to‘liq va mos rivojlantiriladi."
+        }
+      },
+      {
+        "id": "lexical_resource",
+        "label": "Lexical Resource",
+        "focus": "So‘z boyligining kengligi, aniqligi, mos collocation va paraphrase ishlatish.",
+        "cues": {
+          "4": "Lug‘at diapazoni tor; tanish mavzulardagina asosiy ma’no yetkaziladi, so‘z tanlash xatolari tez-tez uchraydi.",
+          "5": "Tanish mavzular uchun yetarli sodda lug‘at bor, lekin moslashuvchanlik cheklangan; paraphrase beqaror.",
+          "6": "Mavzuni muhokama qilishga yetadigan lug‘at; noaniq yoki noo‘rin tanlovlar bo‘lishi mumkin, lekin ma’no ko‘pincha aniq.",
+          "7": "Turli mavzularda moslashuvchan lug‘at, ayrim kamroq odatiy birliklar va paraphrase; collocation tanlovida ayrim xatolar bor.",
+          "8": "Keng lug‘at bilan aniq ma’no ifodalanadi; kamroq odatiy/idiomatik birliklar mahorat bilan qo‘llanadi, mayda noaniqliklar bo‘lishi mumkin.",
+          "9": "Mavzular bo‘yicha juda moslashuvchan va aniq tanlov; idiomatik til tabiiy va to‘g‘ri ishlatiladi."
+        }
+      },
+      {
+        "id": "grammatical_range_accuracy",
+        "label": "Grammatical Range & Accuracy",
+        "focus": "Turli grammatik tuzilmalarni moslashuvchan va aniq qo‘llash.",
+        "cues": {
+          "4": "Asosan sodda gaplar; ergash tuzilmalar kam, grammatik xatolar ba’zan tushunishni qiyinlashtiradi.",
+          "5": "Oddiy gaplar odatda aniqroq; murakkab tuzilmalar diapazoni tor va ko‘pincha xatolar bilan keladi.",
+          "6": "Sodda va murakkab gaplar aralash; moslashuvchanlik cheklangan, lekin xatolar odatda tushunishga jiddiy xalaqit bermaydi.",
+          "7": "Murakkab tuzilmalar turlicha qo‘llanadi; ko‘p gaplar to‘g‘ri, ammo grammatik xatolar hanuz uchraydi.",
+          "8": "Keng tuzilmalar moslashuvchan ishlatiladi; gaplarning aksariyati to‘g‘ri, xatolar kam va odatda tasodifiy.",
+          "9": "To‘liq va tabiiy grammatik diapazon; tuzilmalar deyarli izchil aniq va mos."
+        }
+      },
+      {
+        "id": "pronunciation",
+        "label": "Pronunciation",
+        "focus": "Tushunarlilik, tovushlar, urg‘u, ritm va intonatsiyani samarali ishlatish.",
+        "cues": {
+          "4": "Talaffuz xususiyatlari diapazoni cheklangan; noto‘g‘ri talaffuzlar tinglovchiga tez-tez qiyinchilik tug‘diradi.",
+          "5": "Ayrim talaffuz xususiyatlarini ishlatadi, ammo ularni izchil nazorat qilmaydi; ba’zi xatolar ravshanlikni pasaytiradi.",
+          "6": "Bir nechta talaffuz xususiyatlarini qo‘llaydi, lekin nazorat aralash; ayrim so‘z yoki tovushlar ravshanlikka ta’sir qilishi mumkin.",
+          "7": "Talaffuz xususiyatlari ko‘pincha samarali; ayrim sust joylar bo‘lsa-da, nutq odatda oson tushuniladi.",
+          "8": "Keng talaffuz xususiyatlari izchil qo‘llanadi; nutq davomida tushunish oson, ona til aksenti tushunarlilikka juda kam ta’sir qiladi.",
+          "9": "Talaffuz xususiyatlari aniq va nozik boshqariladi; nutqni tushunish juda oson."
+        }
+      }
+    ],
+    "interpretation_policy": {
+      "automated_ielts_band": false,
+      "azure_metrics_are_ielts_criteria": false,
+      "pause_or_wpm_are_fluency_band": false,
+      "accent_imitation_required": false,
+      "use": "Recordingni qayta tinglab, descriptor bilan o‘z-o‘zini tahlil qilish uchun. Pauza, WPM, transcript va Azure ko‘rsatkichlari faqat alohida yordamchi dalillar."
+    }
+  }
+}

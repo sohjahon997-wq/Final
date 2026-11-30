@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "created_date": "2026-11-28",
+  "source_archive": {
+    "file": "finally-goat-stage121 (1).zip",
+    "sha256": "11567459f14a1b6c8b11dac7198d48a2a74bb93eab6665aaf66de5568b3b9362",
+    "size_bytes": 76355160,
+    "zip_testzip_result": null
+  },
+  "archive_structure": {
+    "entries_including_dirs": 1161,
+    "file_entries": 1161,
+    "directory_entries": 0,
+    "duplicate_entry_names": 0,
+    "unsafe_absolute_or_parent_paths": [],
+    "symlink_entries": [],
+    "every_entry_readable": true
+  },
+  "content_inventory": {
+    "files": 1161,
+    "uncompressed_bytes": 114613446,
+    "exact_duplicate_content_groups": 13,
+    "files_in_exact_duplicate_groups": 27,
+    "exact_duplicate_groups": [
+      [
+        "IELTS_Boost_Stage106_QA_Report_UZ.md",
+        "docs/STAGE106_QA_REPORT_UZ.md"
+      ],
+      [
+        "IELTS_Boost_Stage107_QA_Report_UZ.md",
+        "docs/STAGE107_QA_REPORT_UZ.md"
+      ],
+      [
+        "IELTS_Boost_Stage109_QA_Report_UZ.md",
+        "docs/STAGE109_QA_REPORT_UZ.md"
+      ],
+      [
+        "IELTS_Boost_Stage110_QA_Report_UZ.md",
+        "docs/STAGE110_QA_REPORT_UZ.md"
+      ],
+      [
+        "IELTS_Boost_Stage74_QA_REPORT_UZ.md",
+        "docs/STAGE74_QA_REPORT_UZ.md"
+      ],
+      [
+        "STAGE106_RELEASE_NOTES_UZ.md",
+        "docs/STAGE106_RELEASE_NOTES_UZ.md"
+      ],
+      [
+        "STAGE108_QA_REPORT_UZ.md",
+        "docs/STAGE108_QA_REPORT_UZ.md"
+      ],
+      [
+        "STAGE36_FEATURES_UZ.md",
+        "docs/STAGE36_FEATURES_UZ.md"
+      ],
+      [
+        "STAGE36_SOURCES_UZ.md",
+        "docs/STAGE36_SOURCES_UZ.md"
+      ],
+      [
+        "VOCABULARY_POLICY_UZ.md",
+        "docs/VOCABULARY_POLICY_UZ.md"
+      ],
+      [
+        "docs/BACKUP_MANAGER_TESTS_60_0.json",
+        "docs/STAGE65_BACKUP_REGRESSION.json"
+      ],
+      [
+        "docs/STAGE60_LISTENING_ENGINE_TESTS.json",
+        "docs/STAGE65_STAGE60_REGRESSION.json"
+      ],
+      [
+        "docs/STAGE73_RELEASE_CHECK_HARNESS.json",
+        "docs/STAGE74_RELEASE_CHECK_HARNESS.json",
+        "docs/STAGE78_RELEASE_CHECK_HARNESS.json"
+      ]
+    ]
+  },
+  "curriculum": {
+    "daily_plan_files": 84,
+    "mismatched_day_week_positions": [],
+    "week_counts": {
+      "1": 7,
+      "2": 7,
+      "3": 7,
+      "4": 7,
+      "5": 7,
+      "6": 7,
+      "7": 7,
+      "8": 7,
+      "9": 7,
+      "10": 7,
+      "11": 7,
+      "12": 7
+    },
+    "phase_counts": {
+      "Poydevor va aniqlik": 28,
+      "Tezlik va murakkablik": 28,
+      "Imtihon rejimi va barqarorlik": 28
+    },
+    "app_data_sha_matches_contract": true,
+    "stage96_manifest_sha_matches_contract": true
+  },
+  "listening_audio": {
+    "manifest_days": 84,
+    "audio_files_verified": 84,
+    "integrity_errors": [],
+    "total_duration_seconds": 15104.35,
+    "average_duration_seconds": 179.81,
+    "total_audio_bytes": 75563778,
+    "manifest_engine": "eSpeak 1.48.15 offline fallback",
+    "human_recordings": false,
+    "neural_tts": false,
+    "human_proof_listening": false
+  },
+  "stage98_listening_mocks": {
+    "test_count": 10,
+    "questions_per_test": 40,
+    "sections_per_test": 4,
+    "questions_per_section": 10,
+    "one_play_per_section": true,
+    "timer_minutes": 30,
+    "raw_score_only": true,
+    "audio_minutes_min": 23.67,
+    "audio_minutes_max": 24.58,
+    "audio_minutes_average": 23.98,
+    "official_ielts_test_claimed": false
+  },
+  "runtime_static_map": {
+    "runtime_javascript_files": 67,
+    "runtime_css_files": 50,
+    "html_direct_scripts": 4,
+    "html_direct_stylesheets": 44,
+    "index_missing_refs": [],
+    "boot_registry_modules": 55,
+    "lazy_mock_modules": 5,
+    "unresolved_relative_imports": []
+  },
+  "existing_checksum_manifests": {
+    "SHA256SUMS.txt": {
+      "listed_entries": 1158,
+      "pass": 1158,
+      "failed": 0,
+      "exit_code": 0,
+      "unlisted_files": [
+        "SHA256SUMS.txt",
+        "docs/STAGE117_PAGES_SMOKE.json",
+        "docs/STAGE117_STATIC_QA.json"
+      ]
+    },
+    "SHA256SUMS_STAGE103.txt": {
+      "exit_code": 1,
+      "failed_entries": 269,
+      "missing_entries": 10,
+      "status": "LEGACY SNAPSHOT DOES NOT MATCH CURRENT TREE; retained unchanged; not treated as authoritative current checksum file"
+    }
+  },
+  "repository_release_gate": {
+    "exit_code": 0,
+    "passed": 26,
+    "total": 26,
+    "failed": 0,
+    "output": [
+      "PASS · Both named Final GOAT workflow files are valid YAML",
+      "PASS · CI validates main/master pushes, pull requests and manual dispatch",
+      "PASS · CI workflow uses least-privilege repository permissions",
+      "PASS · Node 26.13.1 and Python 3.13 are explicitly pinned",
+      "PASS · CI runs the exact npm package installation and verifies the dependency tree",
+      "PASS · CI executes the FSRS v6 package conformance gate",
+      "PASS · CI runs the full historical regression range 1–90",
+      "PASS · Stage120 learner/browser acceptance runs before Stage121 release gate",
+      "PASS · Source checksums are verified before and after all acceptance tests",
+      "PASS · Pages deploy waits for the named CI workflow on completed runs",
+      "PASS · Deploy rejects failed, PR, fork and non-main branch runs",
+      "PASS · Deploy checks out the exact SHA that passed CI",
+      "PASS · Deploy rejects a stale CI commit after a newer push",
+      "PASS · Deploy job has only Pages/OIDC permissions",
+      "PASS · Pages deploy actions are explicitly version-pinned",
+      "PASS · Only the allowlisted public Pages artifact is deployed",
+      "PASS · No untrusted workflow_run artifact is downloaded",
+      "PASS · Application keeps the verified Node >=24 and exact FSRS package contract",
+      "PASS · Stage121 gate is registered in package scripts",
+      "PASS · .npmrc enforces the Node engine declared by package.json",
+      "PASS · Browser exports are written to temporary directories, not into docs/source files",
+      "PASS · Dead-code scan excludes test evidence and docs from runtime reference counts",
+      "PASS · Core runtime, public artifact builder, and all three Stage120 browser suites are present",
+      "PASS · Pinned Python browser/test dependencies are present",
+      "PASS · No fabricated npm lockfile is shipped; exact dependency pins and limitation are documented",
+      "PASS · Workflow YAML contains no hard-coded AI/Turnstile credential material",
+      "Stage121 repository/release gate: 26/26 PASS; 0 FAIL"
+    ]
+  },
+  "source_pdf_limitations": "The supplied audit PDF stated that it examined only the first 500 of 1,161 ZIP entries for its file-list/size review. This baseline inventory hashes and reads all 1,161 file entries.",
+  "not_tested_in_this_direction": [
+    "full browser end-to-end acceptance",
+    "real Android device",
+    "remote GitHub Actions run",
+    "GitHub Pages production deployment",
+    "Cloudflare/AI service deployment"
+  ]
+}

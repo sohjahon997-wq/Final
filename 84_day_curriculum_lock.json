@@ -1,0 +1,897 @@
+{
+  "schema_version": "1.0",
+  "created_date": "2026-11-28",
+  "protection_policy": "These files are immutable baseline inputs. Improvements must preserve byte-for-byte content unless the user explicitly authorizes a curriculum change.",
+  "daily_files_count": 84,
+  "daily_files": [
+    {
+      "day": 1,
+      "path": "data/days/day-01.json",
+      "size_bytes": 37397,
+      "sha256": "eb4c034ae8ec9bb5729b696e3c4df6e797e038b67c19fbabfb14925281c45653",
+      "phase": "Poydevor va aniqlik",
+      "week": 1,
+      "day_in_week": 1,
+      "theme": "Sleeping on the job"
+    },
+    {
+      "day": 2,
+      "path": "data/days/day-02.json",
+      "size_bytes": 37209,
+      "sha256": "a359256599ac0a18d5fdeb72c4d9efabe5bd37b94ff4ef1de9b022c45c859b88",
+      "phase": "Poydevor va aniqlik",
+      "week": 1,
+      "day_in_week": 2,
+      "theme": "A Brief History of Humans and Food"
+    },
+    {
+      "day": 3,
+      "path": "data/days/day-03.json",
+      "size_bytes": 35456,
+      "sha256": "97c474af3ef63fcddafb07fbd138d355938613a179f697a22f0cc73826f716b5",
+      "phase": "Poydevor va aniqlik",
+      "week": 1,
+      "day_in_week": 3,
+      "theme": "The History of the Picnic"
+    },
+    {
+      "day": 4,
+      "path": "data/days/day-04.json",
+      "size_bytes": 36851,
+      "sha256": "ae754ba83c241eeb2e301bedb7c08a6d81041975cc6653014d727b15975fab95",
+      "phase": "Poydevor va aniqlik",
+      "week": 1,
+      "day_in_week": 4,
+      "theme": "The History of Dolls"
+    },
+    {
+      "day": 5,
+      "path": "data/days/day-05.json",
+      "size_bytes": 36319,
+      "sha256": "40d2cc643be179ccc8674d26f8cb1267ea45e8af5edd480d173d644c2b91bc0c",
+      "phase": "Poydevor va aniqlik",
+      "week": 1,
+      "day_in_week": 5,
+      "theme": "The History of Ice Cream"
+    },
+    {
+      "day": 6,
+      "path": "data/days/day-06.json",
+      "size_bytes": 37619,
+      "sha256": "70b4c199c2fe626796440bacc594c79db20e5c814376980cacc36e27ba4ff888",
+      "phase": "Poydevor va aniqlik",
+      "week": 1,
+      "day_in_week": 6,
+      "theme": "Katherine Mansfield"
+    },
+    {
+      "day": 7,
+      "path": "data/days/day-07.json",
+      "size_bytes": 38798,
+      "sha256": "14c1245bb5e25ce4c92fbc7ae782469474bd5af75424c5a3508d22602a6bc968",
+      "phase": "Poydevor va aniqlik",
+      "week": 1,
+      "day_in_week": 7,
+      "theme": "The Life and Work of Marie Curie"
+    },
+    {
+      "day": 8,
+      "path": "data/days/day-08.json",
+      "size_bytes": 37531,
+      "sha256": "72c512bb59156286250ca38dc72906edfead94c4793a46ebc0b6442e4a4a2a47",
+      "phase": "Poydevor va aniqlik",
+      "week": 2,
+      "day_in_week": 1,
+      "theme": "Cyriacus – An early cultural tourist"
+    },
+    {
+      "day": 9,
+      "path": "data/days/day-09.json",
+      "size_bytes": 36554,
+      "sha256": "639ebf9b899ef72ecebab6a7b3ac10b1315303063014866d2574e5ae5aca2058",
+      "phase": "Poydevor va aniqlik",
+      "week": 2,
+      "day_in_week": 2,
+      "theme": "The Romantic Poets"
+    },
+    {
+      "day": 10,
+      "path": "data/days/day-10.json",
+      "size_bytes": 36523,
+      "sha256": "1d58b94bede2216919ba44888306dfb201e346f46bf425cd9c7dde241e534243",
+      "phase": "Poydevor va aniqlik",
+      "week": 2,
+      "day_in_week": 3,
+      "theme": "Thomas Cole: American Nature Painter"
+    },
+    {
+      "day": 11,
+      "path": "data/days/day-11.json",
+      "size_bytes": 36125,
+      "sha256": "4d703aa7ae8523cea5237050451f0dd9eded487a2f89217e4e3853306f19b99c",
+      "phase": "Poydevor va aniqlik",
+      "week": 2,
+      "day_in_week": 4,
+      "theme": "Dmitri Ivanovich Mendeleev"
+    },
+    {
+      "day": 12,
+      "path": "data/days/day-12.json",
+      "size_bytes": 36316,
+      "sha256": "1c2c8a152d1c87078716d05a9c8003d1ba3b5d3f6360a8bedda586dd6c36547a",
+      "phase": "Poydevor va aniqlik",
+      "week": 2,
+      "day_in_week": 5,
+      "theme": "Australian artist Margaret Preston"
+    },
+    {
+      "day": 13,
+      "path": "data/days/day-13.json",
+      "size_bytes": 38251,
+      "sha256": "8a164a31b85559eadb17e9a1eaa5879a6d4612ce732806a4b20350aa5b82ffba",
+      "phase": "Poydevor va aniqlik",
+      "week": 2,
+      "day_in_week": 6,
+      "theme": "Geoff Brash"
+    },
+    {
+      "day": 14,
+      "path": "data/days/day-14.json",
+      "size_bytes": 38466,
+      "sha256": "1070ff3249c7c8ede7a3b2879070a6adf5cdd8d0d3de282926d3e12311af4314",
+      "phase": "Poydevor va aniqlik",
+      "week": 2,
+      "day_in_week": 7,
+      "theme": "South Pole Adventurer"
+    },
+    {
+      "day": 15,
+      "path": "data/days/day-15.json",
+      "size_bytes": 37140,
+      "sha256": "aa13d09d6e1fc11d46ee5872566759977fdc7b9383560cf7849840026f287e45",
+      "phase": "Poydevor va aniqlik",
+      "week": 3,
+      "day_in_week": 1,
+      "theme": "The women scientists of Bologna"
+    },
+    {
+      "day": 16,
+      "path": "data/days/day-16.json",
+      "size_bytes": 37334,
+      "sha256": "3fd5c2e0fcedd377333074396d43a3a961a96ab78853b30ad5218fb47ea3690f",
+      "phase": "Poydevor va aniqlik",
+      "week": 3,
+      "day_in_week": 2,
+      "theme": "The New Zealand writer Margaret Mahy"
+    },
+    {
+      "day": 17,
+      "path": "data/days/day-17.json",
+      "size_bytes": 36440,
+      "sha256": "7fb06a1b45af6ac2f7885e64d154efe6025fbecb48b3531c5a462d108a9cef15",
+      "phase": "Poydevor va aniqlik",
+      "week": 3,
+      "day_in_week": 3,
+      "theme": "Jean Piaget 1896–1980"
+    },
+    {
+      "day": 18,
+      "path": "data/days/day-18.json",
+      "size_bytes": 36412,
+      "sha256": "ed94a471ad5de54b85db39b2740d2fc1d667443e5e375fcdde17cac39cdce8e6",
+      "phase": "Poydevor va aniqlik",
+      "week": 3,
+      "day_in_week": 4,
+      "theme": "Peter Drucker – Father of modern management"
+    },
+    {
+      "day": 19,
+      "path": "data/days/day-19.json",
+      "size_bytes": 37254,
+      "sha256": "2c0503955de666476bd451892f7d17caf1106dfb866be56caae90265daca21fc",
+      "phase": "Poydevor va aniqlik",
+      "week": 3,
+      "day_in_week": 5,
+      "theme": "Gordon Moore – Titan of Technology"
+    },
+    {
+      "day": 20,
+      "path": "data/days/day-20.json",
+      "size_bytes": 38455,
+      "sha256": "59e525dc2eff2018ca1f1339ef75015f9b1445596086b8af2bc586abb7adaf6a",
+      "phase": "Poydevor va aniqlik",
+      "week": 3,
+      "day_in_week": 6,
+      "theme": "Bovids"
+    },
+    {
+      "day": 21,
+      "path": "data/days/day-21.json",
+      "size_bytes": 38231,
+      "sha256": "8ed1426063b29eca921f83744f0884f7f2c68bb33ab6d8b3ac14c32daa6e9931",
+      "phase": "Poydevor va aniqlik",
+      "week": 3,
+      "day_in_week": 7,
+      "theme": "Learning a language – 10 things you need to know"
+    },
+    {
+      "day": 22,
+      "path": "data/days/day-22.json",
+      "size_bytes": 37456,
+      "sha256": "12e2882ef020ee5122ae5f75abdb9b1219895676a8540fe6530c2e9cc32d63a0",
+      "phase": "Poydevor va aniqlik",
+      "week": 4,
+      "day_in_week": 1,
+      "theme": "Top of the morning"
+    },
+    {
+      "day": 23,
+      "path": "data/days/day-23.json",
+      "size_bytes": 36836,
+      "sha256": "146f8450ad58018929202f495c9a83b5ddeeed95bd3915fccb998ca99271f760",
+      "phase": "Poydevor va aniqlik",
+      "week": 4,
+      "day_in_week": 2,
+      "theme": "Global attention span is narrowing and trends don’t last as long,"
+    },
+    {
+      "day": 24,
+      "path": "data/days/day-24.json",
+      "size_bytes": 35866,
+      "sha256": "1f08730858e900694a2be492094bd3ba225470f04a15c3b45c64d0ff42198cb9",
+      "phase": "Poydevor va aniqlik",
+      "week": 4,
+      "day_in_week": 3,
+      "theme": "Should I worry about how much sugar I consume?"
+    },
+    {
+      "day": 25,
+      "path": "data/days/day-25.json",
+      "size_bytes": 37467,
+      "sha256": "01fdc21a396f986e79e6e11741ac77e4b160ed557d4a4d75dbc2aec7c0b3e0f2",
+      "phase": "Poydevor va aniqlik",
+      "week": 4,
+      "day_in_week": 4,
+      "theme": "Why thinking on paper is a fast way to focus"
+    },
+    {
+      "day": 26,
+      "path": "data/days/day-26.json",
+      "size_bytes": 37041,
+      "sha256": "f50d409de1830135b35b25b0a111f02425e17e1a27fb5e06f00a30b1a3c54a69",
+      "phase": "Poydevor va aniqlik",
+      "week": 4,
+      "day_in_week": 5,
+      "theme": "The alarming truth about how sugar ruins your sleep"
+    },
+    {
+      "day": 27,
+      "path": "data/days/day-27.json",
+      "size_bytes": 37635,
+      "sha256": "98e38567798fdf54caec8bff6215ed9517f97362a6d1b4ba2f39a5c50ddce457",
+      "phase": "Poydevor va aniqlik",
+      "week": 4,
+      "day_in_week": 6,
+      "theme": "How to overcome your mistakes"
+    },
+    {
+      "day": 28,
+      "path": "data/days/day-28.json",
+      "size_bytes": 38755,
+      "sha256": "5f1c050da37af55a941f80ad80eb910dea4d70ca3bbce1017df8f46c954c28d3",
+      "phase": "Poydevor va aniqlik",
+      "week": 4,
+      "day_in_week": 7,
+      "theme": "Why you procrastinate even when it feels bad"
+    },
+    {
+      "day": 29,
+      "path": "data/days/day-29.json",
+      "size_bytes": 36795,
+      "sha256": "f254f84476bde56077a81b150c29dbca3b2a07a3122eea966cc78b5e82e1d826",
+      "phase": "Tezlik va murakkablik",
+      "week": 5,
+      "day_in_week": 1,
+      "theme": "Headache 101"
+    },
+    {
+      "day": 30,
+      "path": "data/days/day-30.json",
+      "size_bytes": 36643,
+      "sha256": "e89b7fc35116fd83ab0d74e360577e9f776fa3c461571fabf61d9e94630c6cf1",
+      "phase": "Tezlik va murakkablik",
+      "week": 5,
+      "day_in_week": 2,
+      "theme": "Recharging the brain"
+    },
+    {
+      "day": 31,
+      "path": "data/days/day-31.json",
+      "size_bytes": 36114,
+      "sha256": "07e1ebcc4dcad77e162218f69a60854c5bc58f67105248513f576db91ace970e",
+      "phase": "Tezlik va murakkablik",
+      "week": 5,
+      "day_in_week": 3,
+      "theme": "Oxygen"
+    },
+    {
+      "day": 32,
+      "path": "data/days/day-32.json",
+      "size_bytes": 36900,
+      "sha256": "ea10090ee0841fd98cbf69d3e0038aa01fcb3105c99f87f71bfc11e876439885",
+      "phase": "Tezlik va murakkablik",
+      "week": 5,
+      "day_in_week": 4,
+      "theme": "Online learning’s big issue"
+    },
+    {
+      "day": 33,
+      "path": "data/days/day-33.json",
+      "size_bytes": 36470,
+      "sha256": "6f7384459e3172084c1e18941574e8c2295299576caef1dfec7ea3c338a623cf",
+      "phase": "Tezlik va murakkablik",
+      "week": 5,
+      "day_in_week": 5,
+      "theme": "The Truth About Work-From-Home Productivity"
+    },
+    {
+      "day": 34,
+      "path": "data/days/day-34.json",
+      "size_bytes": 38433,
+      "sha256": "91bdfc45fc4f318ceb4535ae3e6f07a967d958af28be77df29eac61c963aa947",
+      "phase": "Tezlik va murakkablik",
+      "week": 5,
+      "day_in_week": 6,
+      "theme": "Who should care for older people?"
+    },
+    {
+      "day": 35,
+      "path": "data/days/day-35.json",
+      "size_bytes": 38337,
+      "sha256": "4d834aece0d77a8ce96240c371098bfdb7f8d1e7c3f9902d70369789e8d701bc",
+      "phase": "Tezlik va murakkablik",
+      "week": 5,
+      "day_in_week": 7,
+      "theme": "4 Simple Ways to Destress in One Minute or Less"
+    },
+    {
+      "day": 36,
+      "path": "data/days/day-36.json",
+      "size_bytes": 36854,
+      "sha256": "6f423b98e3aebf81b39bbd073e474890ee646bab101d393faa903a35acca159b",
+      "phase": "Tezlik va murakkablik",
+      "week": 6,
+      "day_in_week": 1,
+      "theme": "Adding Up To Happiness"
+    },
+    {
+      "day": 37,
+      "path": "data/days/day-37.json",
+      "size_bytes": 37432,
+      "sha256": "e51d6050d06cb52e06779aaaa841f6104ebafdbed1679be196c285402469de61",
+      "phase": "Tezlik va murakkablik",
+      "week": 6,
+      "day_in_week": 2,
+      "theme": "Five Signs of a Highly Intelligent Person"
+    },
+    {
+      "day": 38,
+      "path": "data/days/day-38.json",
+      "size_bytes": 37099,
+      "sha256": "947b2a39c8fa299dec494fe913f5067a1bb31693960421250ae58e8d62c88223",
+      "phase": "Tezlik va murakkablik",
+      "week": 6,
+      "day_in_week": 3,
+      "theme": "Surely you remember?"
+    },
+    {
+      "day": 39,
+      "path": "data/days/day-39.json",
+      "size_bytes": 36118,
+      "sha256": "6ab01de0d79fd845f85fdf62ed0dd1aaae97f189fe49546d16a3d11d52df23b0",
+      "phase": "Tezlik va murakkablik",
+      "week": 6,
+      "day_in_week": 4,
+      "theme": "Why Play Is Important"
+    },
+    {
+      "day": 40,
+      "path": "data/days/day-40.json",
+      "size_bytes": 37140,
+      "sha256": "fb45c6130758325db72d810f6d7677eeb1028f4f77eab081cf8b581772906735",
+      "phase": "Tezlik va murakkablik",
+      "week": 6,
+      "day_in_week": 5,
+      "theme": "95 Percent of the Universe Is Missing"
+    },
+    {
+      "day": 41,
+      "path": "data/days/day-41.json",
+      "size_bytes": 38038,
+      "sha256": "66afdec78b2d1b43b314f7de3f5370a73aca3cda98d03c3644f1c621b425a146",
+      "phase": "Tezlik va murakkablik",
+      "week": 6,
+      "day_in_week": 6,
+      "theme": "Meet Uzbekistan’s first unicorn: e-commerce startup Uzum"
+    },
+    {
+      "day": 42,
+      "path": "data/days/day-42.json",
+      "size_bytes": 38354,
+      "sha256": "e29b855ae2c117171dae9ec85573fe2b29b864547a582a998044d157929919d9",
+      "phase": "Tezlik va murakkablik",
+      "week": 6,
+      "day_in_week": 7,
+      "theme": "If you want to live a life rich in meaning, first you must learn how"
+    },
+    {
+      "day": 43,
+      "path": "data/days/day-43.json",
+      "size_bytes": 37646,
+      "sha256": "9cbca693fcc1c762e8301d3f9b26033fec42ec5f4183fc7a88819a8f806c42ff",
+      "phase": "Tezlik va murakkablik",
+      "week": 7,
+      "day_in_week": 1,
+      "theme": "The Black Sailor Whose Heroic Actions During a Shipwreck Made"
+    },
+    {
+      "day": 44,
+      "path": "data/days/day-44.json",
+      "size_bytes": 37317,
+      "sha256": "cbfafa82c20db031c2a7f9d55c3af1b15ee52c8f79787217d686b5fc5bf7b97b",
+      "phase": "Tezlik va murakkablik",
+      "week": 7,
+      "day_in_week": 2,
+      "theme": "One Reason Migrating Birds Get Lost Is Out of This World"
+    },
+    {
+      "day": 45,
+      "path": "data/days/day-45.json",
+      "size_bytes": 35816,
+      "sha256": "e2cf23b1c32a925a46f6148384afc937da0d270ea367ad58e467f46b9c8d8587",
+      "phase": "Tezlik va murakkablik",
+      "week": 7,
+      "day_in_week": 3,
+      "theme": "New Devices Could Change the Way We Measure Blood Pressure"
+    },
+    {
+      "day": 46,
+      "path": "data/days/day-46.json",
+      "size_bytes": 37113,
+      "sha256": "725d5bfd55a1d31cd7f213380246aea19a0de17c1c8a4b3b2067359c6b95a685",
+      "phase": "Tezlik va murakkablik",
+      "week": 7,
+      "day_in_week": 4,
+      "theme": "Coin flips don’t truly have a 50/50 chance of being heads or tails"
+    },
+    {
+      "day": 47,
+      "path": "data/days/day-47.json",
+      "size_bytes": 36327,
+      "sha256": "5e6ddeb43aa37a07b8f8421cb1e044973c16801a01fb76e7384105bcc14c8d42",
+      "phase": "Tezlik va murakkablik",
+      "week": 7,
+      "day_in_week": 5,
+      "theme": "Arctic seals have weird bones in their noses that help them stay"
+    },
+    {
+      "day": 48,
+      "path": "data/days/day-48.json",
+      "size_bytes": 37505,
+      "sha256": "91526c1ee2f663222f3dde7154f50ef3af5306956e5b7de56f7f3d026bcf5bab",
+      "phase": "Tezlik va murakkablik",
+      "week": 7,
+      "day_in_week": 6,
+      "theme": "Doomscrolling dangers"
+    },
+    {
+      "day": 49,
+      "path": "data/days/day-49.json",
+      "size_bytes": 38890,
+      "sha256": "31c3d9df1f8e7b1d42ece627cbbc5257ec6d8e76def2420e6e8aab5d93ab8203",
+      "phase": "Tezlik va murakkablik",
+      "week": 7,
+      "day_in_week": 7,
+      "theme": "Molecular computer is extremely energy efficient"
+    },
+    {
+      "day": 50,
+      "path": "data/days/day-50.json",
+      "size_bytes": 37928,
+      "sha256": "d73bde0aaecce7d882a4c324658f30f4313d20dd8cf5bdf462ceb48a7c95765b",
+      "phase": "Tezlik va murakkablik",
+      "week": 8,
+      "day_in_week": 1,
+      "theme": "Predatory Journals That Publish Shoddy Research Put People’s"
+    },
+    {
+      "day": 51,
+      "path": "data/days/day-51.json",
+      "size_bytes": 36759,
+      "sha256": "fb56e1bce11540caa0a75cea8f790c62e82190b803e922754b75f684b36aaffa",
+      "phase": "Tezlik va murakkablik",
+      "week": 8,
+      "day_in_week": 2,
+      "theme": "Sea Dragons Are Incredibly Strange Creatures, And We May"
+    },
+    {
+      "day": 52,
+      "path": "data/days/day-52.json",
+      "size_bytes": 35926,
+      "sha256": "a963d0b2f979d4d045a31af074bb770b8f973d6bc54a9ca370165498c72d6774",
+      "phase": "Tezlik va murakkablik",
+      "week": 8,
+      "day_in_week": 3,
+      "theme": "The everyday miracle of writing"
+    },
+    {
+      "day": 53,
+      "path": "data/days/day-53.json",
+      "size_bytes": 36212,
+      "sha256": "0881b15351188e791d866280f2fe360c48b0301baeef13a805ec30a5b7b2bd70",
+      "phase": "Tezlik va murakkablik",
+      "week": 8,
+      "day_in_week": 4,
+      "theme": "The Importance of Dostoevsky"
+    },
+    {
+      "day": 54,
+      "path": "data/days/day-54.json",
+      "size_bytes": 36515,
+      "sha256": "5f26093ffa724d3e691f9c6e6685058f9c84d49ab0f1d3f1e208d7227051c682",
+      "phase": "Tezlik va murakkablik",
+      "week": 8,
+      "day_in_week": 5,
+      "theme": "Climate-fuelled wave patterns pose an erosion risk for developing"
+    },
+    {
+      "day": 55,
+      "path": "data/days/day-55.json",
+      "size_bytes": 38738,
+      "sha256": "b7fd7a744a95850db593e0caeb7eeb409099eb399967443d2dc49378bd9475b1",
+      "phase": "Tezlik va murakkablik",
+      "week": 8,
+      "day_in_week": 6,
+      "theme": "Controversy Grows Over whether Mars Samples Endanger Earth"
+    },
+    {
+      "day": 56,
+      "path": "data/days/day-56.json",
+      "size_bytes": 38795,
+      "sha256": "5b42cd963624abaa0ed630a63b823c1e6cbeb08b2493dab0cc4df57ef7ec75a2",
+      "phase": "Tezlik va murakkablik",
+      "week": 8,
+      "day_in_week": 7,
+      "theme": "COVID reinfections could be more severe for some – but overall"
+    },
+    {
+      "day": 57,
+      "path": "data/days/day-57.json",
+      "size_bytes": 37406,
+      "sha256": "a9fc0473d02a25ee4a8b2f46db7cf33a6ff0962bf395fb7260ce69b73e049a90",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 9,
+      "day_in_week": 1,
+      "theme": "Do Your Genes or Environment Predict Your Weight? The Science"
+    },
+    {
+      "day": 58,
+      "path": "data/days/day-58.json",
+      "size_bytes": 37751,
+      "sha256": "e1bb1fbb09f00da0eebcc2f17ef721a32bb441045c3c1e7207b7edfad410203e",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 9,
+      "day_in_week": 2,
+      "theme": "ESG should be boiled down to one simple measure: emissions"
+    },
+    {
+      "day": 59,
+      "path": "data/days/day-59.json",
+      "size_bytes": 36898,
+      "sha256": "b8100948d490295974481b50dc827048d2217a3863253b844f010b10dfba3782",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 9,
+      "day_in_week": 3,
+      "theme": "Friendly fungi help forests fight climate change"
+    },
+    {
+      "day": 60,
+      "path": "data/days/day-60.json",
+      "size_bytes": 36956,
+      "sha256": "efc14b37beeb090124cd1e83e3badfab074ff046e2fe00287ae96e684e84ccd4",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 9,
+      "day_in_week": 4,
+      "theme": "Glycaemic index doesn’t reliably predict blood sugar"
+    },
+    {
+      "day": 61,
+      "path": "data/days/day-61.json",
+      "size_bytes": 37471,
+      "sha256": "025b4e9d9be267f789a90bf7219303dc8e98b62fd32b45cda6d8e14197434be4",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 9,
+      "day_in_week": 5,
+      "theme": "Green gases can help in the shift from fossil fuels to electricity"
+    },
+    {
+      "day": 62,
+      "path": "data/days/day-62.json",
+      "size_bytes": 38186,
+      "sha256": "0d9b733d4ee4fdf9fc81eb33c4b1bd135e1a0764e9eb4ea90c19fb42f77c5116",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 9,
+      "day_in_week": 6,
+      "theme": "Alpha females reign supreme in meerkat world"
+    },
+    {
+      "day": 63,
+      "path": "data/days/day-63.json",
+      "size_bytes": 37722,
+      "sha256": "a1d7370a5cd4fd92491931d4d1d20d0aa602f8e9d83e5576abb4bde0a898f22f",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 9,
+      "day_in_week": 7,
+      "theme": "Alpha females reign supreme in meerkat world"
+    },
+    {
+      "day": 64,
+      "path": "data/days/day-64.json",
+      "size_bytes": 37483,
+      "sha256": "ad1c6d1a14d7d52e34196e3d2cc5eb8f7084706b59ab2bbdbe30b5c45850079e",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 10,
+      "day_in_week": 1,
+      "theme": "Alpha females reign supreme in meerkat world"
+    },
+    {
+      "day": 65,
+      "path": "data/days/day-65.json",
+      "size_bytes": 36369,
+      "sha256": "9167ecce127e0c16d0f758b54f5577b8f84443cf843777f9a62b743443aed66c",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 10,
+      "day_in_week": 2,
+      "theme": "What to do with an ancient Maya pot"
+    },
+    {
+      "day": 66,
+      "path": "data/days/day-66.json",
+      "size_bytes": 35027,
+      "sha256": "d44a335115f16e6a61cb5e599323e10fee6ad800f1658f3b88e67547a0ecf8d7",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 10,
+      "day_in_week": 3,
+      "theme": "Learning from disasters: reflections from Los Angeles"
+    },
+    {
+      "day": 67,
+      "path": "data/days/day-67.json",
+      "size_bytes": 36722,
+      "sha256": "881724d131f7210d0849d99765e826c8e4c997424c3ac755c5d0c22d433e695b",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 10,
+      "day_in_week": 4,
+      "theme": "Learning from disasters: reflections from Los Angeles"
+    },
+    {
+      "day": 68,
+      "path": "data/days/day-68.json",
+      "size_bytes": 36581,
+      "sha256": "cc5045bdf1ac47def64f66975350cad0aebd87bab2a403b95ded8ba634338c0d",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 10,
+      "day_in_week": 5,
+      "theme": "Learning from disasters: reflections from Los Angeles"
+    },
+    {
+      "day": 69,
+      "path": "data/days/day-69.json",
+      "size_bytes": 37180,
+      "sha256": "baf43f7a0da200b34a80c5d9c8ef2ec69577c49dc4c971ddfd5f84d2b228b86a",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 10,
+      "day_in_week": 6,
+      "theme": "Learning from disasters: building back better"
+    },
+    {
+      "day": 70,
+      "path": "data/days/day-70.json",
+      "size_bytes": 38295,
+      "sha256": "7cc65e58a8d71104062f02a05300f03d6bb386c2074f1839273a5d0a8961b19b",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 10,
+      "day_in_week": 7,
+      "theme": "Learning from disasters: building back better"
+    },
+    {
+      "day": 71,
+      "path": "data/days/day-71.json",
+      "size_bytes": 36373,
+      "sha256": "e77b7074e000264af8aa2117dd2f6c070271999b952edb747024585c77b61e96",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 11,
+      "day_in_week": 1,
+      "theme": "Learning from disasters: building back better"
+    },
+    {
+      "day": 72,
+      "path": "data/days/day-72.json",
+      "size_bytes": 36303,
+      "sha256": "34af72804379fef1e491307fae0b562cc82fa48ede6694924b41e0efe38b068b",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 11,
+      "day_in_week": 2,
+      "theme": "Learning from disasters: building back better"
+    },
+    {
+      "day": 73,
+      "path": "data/days/day-73.json",
+      "size_bytes": 35861,
+      "sha256": "050cdbd74b317a44c42e9d3a592154542aba116ac9ee972a45171a791c10e345",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 11,
+      "day_in_week": 3,
+      "theme": "Elephants talk with their trunks"
+    },
+    {
+      "day": 74,
+      "path": "data/days/day-74.json",
+      "size_bytes": 36608,
+      "sha256": "137e384c8192dc59d811638684b91d8baa8ed8011209903d5cf091c5dfcd8489",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 11,
+      "day_in_week": 4,
+      "theme": "How to engineer the perfect hike"
+    },
+    {
+      "day": 75,
+      "path": "data/days/day-75.json",
+      "size_bytes": 35846,
+      "sha256": "6846990da2b13e4dea537b7a5915a8771eba29836f813cacb6bcefe427e4bb0a",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 11,
+      "day_in_week": 5,
+      "theme": "How to engineer the perfect hike"
+    },
+    {
+      "day": 76,
+      "path": "data/days/day-76.json",
+      "size_bytes": 37595,
+      "sha256": "a2d7b67526df02dbf57791cb522fdadbe84eb523f718b45c9a0844ddc6404117",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 11,
+      "day_in_week": 6,
+      "theme": "How to engineer the perfect hike"
+    },
+    {
+      "day": 77,
+      "path": "data/days/day-77.json",
+      "size_bytes": 37552,
+      "sha256": "326a243042a122282ec981f5b9d343cb894cf07e236131637a493d3dd708a743",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 11,
+      "day_in_week": 7,
+      "theme": "How to engineer the perfect hike"
+    },
+    {
+      "day": 78,
+      "path": "data/days/day-78.json",
+      "size_bytes": 36651,
+      "sha256": "d6c1f9d73275308e87e874fcb45d12afc76941df55920a3b469bf2b8515313d4",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 12,
+      "day_in_week": 1,
+      "theme": "The industrial waste site that glitters like a glacier"
+    },
+    {
+      "day": 79,
+      "path": "data/days/day-79.json",
+      "size_bytes": 37187,
+      "sha256": "5f2660fb04bfb857bf25d040f6b11d98263baf9d7eae414de70c652868f1bcd7",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 12,
+      "day_in_week": 2,
+      "theme": "The industrial waste site that glitters like a glacier"
+    },
+    {
+      "day": 80,
+      "path": "data/days/day-80.json",
+      "size_bytes": 37018,
+      "sha256": "e5eba0f30d76beaaa797c48fd92626c42915f363025714cce479bdcc299e665c",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 12,
+      "day_in_week": 3,
+      "theme": "Decoding the lost scripts of the ancient world"
+    },
+    {
+      "day": 81,
+      "path": "data/days/day-81.json",
+      "size_bytes": 35769,
+      "sha256": "3f4f3aca1f5780ccf10fa1e567609fdd076be08569cd48a8a67037be5e895117",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 12,
+      "day_in_week": 4,
+      "theme": "Decoding the lost scripts of the ancient world"
+    },
+    {
+      "day": 82,
+      "path": "data/days/day-82.json",
+      "size_bytes": 36605,
+      "sha256": "a38ed1e9f12ddc44aa44957662971cd4c902b9aabfac14b32c3c6e5a32f9b708",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 12,
+      "day_in_week": 5,
+      "theme": "Decoding the lost scripts of the ancient world"
+    },
+    {
+      "day": 83,
+      "path": "data/days/day-83.json",
+      "size_bytes": 37364,
+      "sha256": "45da7aea6e14ae300f1873a6d018dfb0286bb49111e6d688a9d2c17a04094861",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 12,
+      "day_in_week": 6,
+      "theme": "Decoding the lost scripts of the ancient world"
+    },
+    {
+      "day": 84,
+      "path": "data/days/day-84.json",
+      "size_bytes": 37902,
+      "sha256": "66789d43e6faef6284a862488f7a0d3519d7fa7bc942e744a4ec53b32bd8b207",
+      "phase": "Imtihon rejimi va barqarorlik",
+      "week": 12,
+      "day_in_week": 7,
+      "theme": "Decoding the lost scripts of the ancient world"
+    }
+  ],
+  "protected_support_files": [
+    {
+      "path": "data/app-data.json",
+      "size_bytes": 1458878,
+      "sha256": "34072c56e503db77c38f6a3200951462608da5aaa270802a0a41125e7d7c7d24"
+    },
+    {
+      "path": "data/stage96-manifest.json",
+      "size_bytes": 16469,
+      "sha256": "6869be5d1aff1579a11344672115b0ab9b881f58fe4aeef12312244643e26cbd"
+    },
+    {
+      "path": "assets/js/core/contract.js",
+      "size_bytes": 1609,
+      "sha256": "2c8a16a89e2d357596b45313535ca2e3c73b00d1630ab2519a3d9774d26e4a9b"
+    }
+  ],
+  "structure_validation": {
+    "day_ids_and_week_positions_all_match": true,
+    "mismatched_days": [],
+    "weeks": {
+      "1": 7,
+      "2": 7,
+      "3": 7,
+      "4": 7,
+      "5": 7,
+      "6": 7,
+      "7": 7,
+      "8": 7,
+      "9": 7,
+      "10": 7,
+      "11": 7,
+      "12": 7
+    },
+    "days_of_week": {
+      "1": 12,
+      "2": 12,
+      "3": 12,
+      "4": 12,
+      "5": 12,
+      "6": 12,
+      "7": 12
+    },
+    "phases": {
+      "Poydevor va aniqlik": 28,
+      "Tezlik va murakkablik": 28,
+      "Imtihon rejimi va barqarorlik": 28
+    }
+  }
+}

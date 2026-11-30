@@ -1,0 +1,680 @@
+{
+  "schema_version": "1.0",
+  "entrypoint": "index.html",
+  "html_direct_loading": {
+    "scripts": [
+      "./assets/js/core/contract.js",
+      "./assets/js/core/module-registry.js",
+      "./assets/js/core/stage119-feature-loader.js",
+      "./assets/js/core/boot.js"
+    ],
+    "stylesheets": [
+      "./assets/css/app-core.css",
+      "./assets/css/stage40-50.css",
+      "./assets/css/stage51.css",
+      "./assets/css/stage56.css",
+      "./assets/css/stage58.css",
+      "./assets/css/stage59-scoring.css",
+      "./assets/css/stage60-listening.css",
+      "./assets/css/stage64-curriculum.css",
+      "./assets/css/stage65-reading.css",
+      "./assets/css/stage66-speaking.css",
+      "./assets/css/stage67-task1.css",
+      "./assets/css/stage68-task2.css",
+      "./assets/css/stage69-resource-intelligence.css",
+      "./assets/css/stage70-reading-intelligence.css",
+      "./assets/css/stage71-listening-intelligence.css",
+      "./assets/css/stage72-speaking-intelligence.css",
+      "./assets/css/stage73-task1-ultimate.css",
+      "./assets/css/stage74-task2-ultimate.css",
+      "./assets/css/stage75-unified-focus.css",
+      "./assets/css/stage78-curriculum.css",
+      "./assets/css/stage79-reading-source-bridge.css",
+      "./assets/css/stage80-reading-studio.css",
+      "./assets/css/stage81-listening-source-bridge.css",
+      "./assets/css/stage82-listening-studio.css",
+      "./assets/css/stage84-speaking-studio.css",
+      "./assets/css/stage85-writing-source-bridge.css",
+      "./assets/css/stage86-writing-studio.css",
+      "./assets/css/stage87-writing-assessment.css",
+      "./assets/css/stage88-vocabulary-master.css",
+      "./assets/css/stage89-90-learning-loop.css",
+      "./assets/css/stage91-92-final-goat.css",
+      "./assets/css/stage96-lazy-data.css",
+      "./assets/css/stage99-speaking-mock.css",
+      "./assets/css/stage103-acl-collocation.css",
+      "./assets/css/stage115-vocabulary-intelligence.css",
+      "./assets/css/stage116-accessibility-ux.css",
+      "./assets/css/stage105-writing-guardrails.css",
+      "./assets/css/stage106-ai-writing-scoring.css",
+      "./assets/css/stage107-writing-revision.css",
+      "./assets/css/stage108-speaking-exam-mode.css",
+      "./assets/css/stage109-speaking-intelligence.css",
+      "./assets/css/stage110-weekly-mentor-review.css",
+      "./assets/css/stage113-writing-calibration.css",
+      "./assets/css/stage112-source-audio-import.css"
+    ]
+  },
+  "runtime_registry": {
+    "definition_file": "assets/js/core/boot.js",
+    "registered_module_count": 55,
+    "modules": [
+      {
+        "id": "app-data",
+        "version": "65.0.0",
+        "description": "84 kunlik source-led curriculum va 672 daily core vocabulary",
+        "dependencies": []
+      },
+      {
+        "id": "stage95-storage",
+        "version": "95.0.0-indexeddb-storage",
+        "description": "IndexedDB-first progress storage, verified legacy migration, quota/persistence diagnostics and safe compatibility adapter",
+        "dependencies": [
+          "app-data"
+        ]
+      },
+      {
+        "id": "stage96-data-loader",
+        "version": "96.0.0-lazy-data",
+        "description": "Integrity-checked day-by-day data shards, one-day idle prefetch and on-demand patterns bank",
+        "dependencies": [
+          "app-data",
+          "stage95-storage"
+        ]
+      },
+      {
+        "id": "vocabulary-shard-loader",
+        "version": "118.0.0-vocabulary-shards",
+        "description": "19,000 canonical vocabulary records in SHA-256-verified 1,000-word shards with bounded concurrency and shared lazy loading",
+        "dependencies": [
+          "app-data",
+          "stage96-data-loader"
+        ]
+      },
+      {
+        "id": "learning-intelligence-contract",
+        "version": "118.0.0-learning-intelligence-contract",
+        "description": "Validated learner-performance signals, conservative daily-new-word policy and evidence-grounded Smart Fix response contract; local-first",
+        "dependencies": [
+          "app-data",
+          "stage95-storage"
+        ]
+      },
+      {
+        "id": "legacy-core",
+        "version": "52.0.0-compat",
+        "description": "Stage 52 verified compatibility runtime with Stage 96 lazy day-data adapter",
+        "dependencies": [
+          "app-data",
+          "stage95-storage",
+          "stage96-data-loader"
+        ]
+      },
+      {
+        "id": "backup-manager",
+        "version": "55.0.0",
+        "description": "Unified progress + dual IndexedDB backup, restore and reset",
+        "dependencies": [
+          "legacy-core"
+        ]
+      },
+      {
+        "id": "stage59-scoring",
+        "version": "59.0.0",
+        "description": "Precision answer-key scoring, criterion evidence, source provenance and confidence safeguards",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager"
+        ]
+      },
+      {
+        "id": "advanced-studio",
+        "version": "74.0.0",
+        "description": "Task 1 and Task 2 Ultimate Masterclasses, 14 verified Task 2 sources, exact local PDF checks, 84-day schedule and evidence reviews",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager",
+          "stage59-scoring"
+        ]
+      },
+      {
+        "id": "vocabulary-index",
+        "version": "118.0.0-sharded-index",
+        "description": "19K canonical vocabulary loaded only through integrity-checked shared JSON shards on Vocabulary Lab entry",
+        "dependencies": [
+          "vocabulary-shard-loader"
+        ]
+      },
+      {
+        "id": "stage58-adaptive",
+        "version": "58.0.0",
+        "description": "Four-skill diagnostics, adaptive practice routes, 50 contextual vocabulary concepts and cross-skill transfer loop",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager",
+          "advanced-studio"
+        ]
+      },
+      {
+        "id": "stage60-listening",
+        "version": "60.0.0",
+        "description": "84 bundled daily listening tracks, natural-audio import, timed transcripts, one-play exam mode, dictation, shadowing and local error intelligence",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager",
+          "advanced-studio",
+          "stage58-adaptive",
+          "stage59-scoring"
+        ]
+      },
+      {
+        "id": "stage65-reading",
+        "version": "65.2.0-source-sha-verified",
+        "description": "Source-led Reading Studio with interactive original article exercises, retrieval review, source-verified NG vocabulary, evidence notes and Error Lab",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager",
+          "stage59-scoring",
+          "stage58-adaptive",
+          "stage60-listening"
+        ]
+      },
+      {
+        "id": "stage66-speaking",
+        "version": "66.0.0",
+        "description": "Source-led Speaking studio with Cambridge/IELTS page locators, 100-slot phrase source notebook, timed rehearsal, second Part 2 attempt, ASR bridge, criterion-specific descriptor review and recording evidence guards",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager",
+          "stage59-scoring",
+          "stage65-reading"
+        ]
+      },
+      {
+        "id": "stage69-resource-intelligence",
+        "version": "69.0.0",
+        "description": "Verified bibliographic source catalogue, 84-day reading map, supplementary challenge locators, publisher test page maps and local-only PDF navigator",
+        "dependencies": [
+          "legacy-core",
+          "stage66-speaking"
+        ]
+      },
+      {
+        "id": "stage70-reading-intelligence",
+        "version": "70.0.0",
+        "description": "Adaptive Reading weakness map, 11 official question-type strategy playbooks, learner evidence ledger and 60-minute practice clock",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager",
+          "stage65-reading",
+          "stage69-resource-intelligence"
+        ]
+      },
+      {
+        "id": "stage71-listening-intelligence",
+        "version": "71.0.0",
+        "description": "Official Listening blueprint, 10 question-type strategies, adaptive review log, 84-day original audio index and natural-accent source guidance",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager",
+          "stage60-listening",
+          "stage70-reading-intelligence"
+        ]
+      },
+      {
+        "id": "stage72-speaking-intelligence",
+        "version": "72.0.0",
+        "description": "Verified user-PDF Speaking source rotation, interactive 65-minute workflow, transcript metrics, four-criterion learner self-review, error repair, phrase and contextual synonym integration",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager",
+          "stage66-speaking",
+          "stage69-resource-intelligence",
+          "stage71-listening-intelligence"
+        ]
+      },
+      {
+        "id": "stage73-writing-task1-ultimate",
+        "version": "73.0.0",
+        "description": "14 visually verified Task 1 PDF locators, 84-day source-led schedule, 70-minute learning workflow and 9/10 internal readiness gate",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager",
+          "stage59-scoring",
+          "advanced-studio",
+          "stage72-speaking-intelligence"
+        ]
+      },
+      {
+        "id": "stage74-writing-task2-ultimate",
+        "version": "74.0.0",
+        "description": "14 publisher Task 2 source locators, 84-day / 60-session map, 70-minute weekly workflow, evidence-backed 0–9 rubric, 9/10 internal readiness gate, grammar transformation and exact local-PDF validation",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager",
+          "stage59-scoring",
+          "advanced-studio",
+          "stage73-writing-task1-ultimate"
+        ]
+      },
+      {
+        "id": "stage75-unified-focus",
+        "version": "75.0.0",
+        "description": "Unified cross-skill Error Lab, transparent deterministic adaptive focus, learner-evidence repair arena, quiet accessible navigation and backup-compatible progress",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager",
+          "advanced-studio",
+          "stage58-adaptive",
+          "stage65-reading",
+          "stage70-reading-intelligence",
+          "stage71-listening-intelligence",
+          "stage72-speaking-intelligence",
+          "stage73-writing-task1-ultimate",
+          "stage74-writing-task2-ultimate"
+        ]
+      },
+      {
+        "id": "stage77-integrity-guard",
+        "version": "77.0.0-integrity-guard",
+        "description": "Read-only release integrity checks for protected 84-day curriculum, 61+23 source map, 672 core vocabulary records and unchanged progress/backup storage",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager",
+          "stage75-unified-focus"
+        ]
+      },
+      {
+        "id": "stage78-curriculum-route",
+        "version": "78.0.0-curriculum-route",
+        "description": "84-day curriculum progression overlay, phase goals and evidence-based checkpoints; canonical source map remains read-only",
+        "dependencies": [
+          "stage77-integrity-guard"
+        ]
+      },
+      {
+        "id": "stage79-reading-source-bridge",
+        "version": "79.0.0-reading-source-bridge",
+        "description": "84-day verified Reading source locator bridge for 61 Articles and 23 National Geographic sessions; personal PDF stays local",
+        "dependencies": [
+          "stage65-reading",
+          "stage69-resource-intelligence",
+          "stage70-reading-intelligence",
+          "stage78-curriculum-route"
+        ]
+      },
+      {
+        "id": "stage80-reading-studio",
+        "version": "80.0.0-reading-studio",
+        "description": "Evidence-led 5-step Reading Studio with explicit 0–10 internal rubric, weekly rotation, Stage70 adaptive links and source-only data policy",
+        "dependencies": [
+          "stage79-reading-source-bridge",
+          "stage70-reading-intelligence",
+          "stage75-unified-focus"
+        ]
+      },
+      {
+        "id": "stage81-listening-source-bridge",
+        "version": "81.0.0-listening-source-bridge",
+        "description": "84-day Listening source locators, official resource links, personal-PDF page navigator and explicit audio provenance; no publisher media bundled",
+        "dependencies": [
+          "stage71-listening-intelligence",
+          "stage78-curriculum-route",
+          "stage80-reading-studio"
+        ]
+      },
+      {
+        "id": "stage82-listening-studio",
+        "version": "82.0.0-listening-studio",
+        "description": "Six-step evidence-led Listening Studio, weekly 7-day focus, five-criterion 0–10 internal review, local progress and Stage60/71 integrations",
+        "dependencies": [
+          "stage81-listening-source-bridge",
+          "stage60-listening",
+          "stage71-listening-intelligence",
+          "stage75-unified-focus"
+        ]
+      },
+      {
+        "id": "stage112-source-audio-import",
+        "version": "112.0.0-source-audio-import",
+        "description": "Metadata-verified local import of learner-owned Kaplan/Collins/Trainer2 Listening and Collins Speaking audio into the existing Stage60 IndexedDB library; no publisher media bundled",
+        "dependencies": [
+          "stage82-listening-studio",
+          "stage60-listening",
+          "stage81-listening-source-bridge"
+        ]
+      },
+      {
+        "id": "stage83-speaking-source-bridge",
+        "version": "83.0.0-speaking-source-bridge",
+        "description": "Verified source-only Speaking map for 84 days, 17 active user-PDF locators (including four Collins Practice Tests 2 additions), three official sample parts and weekly source rotation",
+        "dependencies": [
+          "stage72-speaking-intelligence",
+          "stage78-curriculum-route"
+        ]
+      },
+      {
+        "id": "stage84-speaking-studio",
+        "version": "84.0.0-speaking-studio",
+        "description": "Local-only microphone recording, manual transcript lab, four official-criterion reflections, evidence-linked repair and 84-day Speaking practice",
+        "dependencies": [
+          "stage83-speaking-source-bridge",
+          "stage66-speaking",
+          "stage72-speaking-intelligence",
+          "stage75-unified-focus"
+        ]
+      },
+      {
+        "id": "stage85-writing-source-bridge",
+        "version": "85.0.0-writing-source-bridge",
+        "description": "Merged 84-day Academic Writing source map with 14 Task 1 and 14 Task 2 publisher locators, official sample-task and examiner calibration references; no prompt payloads bundled",
+        "dependencies": [
+          "stage73-writing-task1-ultimate",
+          "stage74-writing-task2-ultimate",
+          "stage78-curriculum-route"
+        ]
+      },
+      {
+        "id": "stage86-writing-studio",
+        "version": "86.0.0-writing-studio",
+        "description": "Unified but separate Task 1/Task 2 composer, optional exam timers, local draft history, four-criterion formative self-review, 9/10 readiness checklist and Stage75 Error Lab integration",
+        "dependencies": [
+          "stage85-writing-source-bridge",
+          "stage73-writing-task1-ultimate",
+          "stage74-writing-task2-ultimate",
+          "stage75-unified-focus"
+        ]
+      },
+      {
+        "id": "stage87-writing-assessment",
+        "version": "87.0.0-writing-ai-assessment-bridge",
+        "description": "Manual AI examiner-style assessment bridge, public descriptor calibration, criterion-level exact draft evidence validation, local persistence and official 60-minute exam format",
+        "dependencies": [
+          "stage86-writing-studio",
+          "stage85-writing-source-bridge",
+          "stage59-scoring"
+        ]
+      },
+      {
+        "id": "stage105-writing-guardrails",
+        "version": "105.0.0-writing-programmatic-guardrails",
+        "description": "Deterministic Academic Writing programmatic checks for word minimums, connected prose, Academic Task 1 overview/key features, visual-data grounding, possible speculation and mechanical number listing; advisory only",
+        "dependencies": [
+          "stage87-writing-assessment",
+          "stage86-writing-studio"
+        ]
+      },
+      {
+        "id": "stage106-writing-ai-scoring",
+        "version": "106.0.0-calibrated-writing-ai-scoring",
+        "description": "Consent-gated serverless AI Writing criterion assessment, exact evidence verification, uncertainty calibration, uploaded examiner-sample anchors and local human-vs-AI comparison; no client-side API key",
+        "dependencies": [
+          "stage87-writing-assessment",
+          "stage105-writing-guardrails"
+        ]
+      },
+      {
+        "id": "stage88-vocabulary-master",
+        "version": "88.0.0-vocabulary-master",
+        "description": "9,000 curated ID references over canonical 19K integrity-checked vocabulary shards, 84-day core, article-source audit, Collins topic map, AWL coverage audit, learner-local wordbook and spaced review",
+        "dependencies": [
+          "vocabulary-index",
+          "stage87-writing-assessment",
+          "advanced-studio",
+          "stage79-reading-source-bridge",
+          "stage80-reading-studio"
+        ]
+      },
+      {
+        "id": "stage89-fsrs-scheduler",
+        "version": "89.0.0-fsrs6",
+        "description": "Single FSRS-6 runtime scheduler with non-destructive history schema, configurable desired retention, relearning steps and append-only review history",
+        "dependencies": [
+          "stage88-vocabulary-master",
+          "backup-manager"
+        ]
+      },
+      {
+        "id": "stage104-fsrs-study-plan",
+        "version": "104.0.0-fsrs6-study-plan",
+        "description": "Non-destructive FSRS-6 migration policy, separate recognition/application dimensions, 90% initial retention and 84-day exam-date scheduling over the single Stage89 scheduler",
+        "dependencies": [
+          "stage89-fsrs-scheduler"
+        ]
+      },
+      {
+        "id": "stage90-learning-loop",
+        "version": "90.0.0-learning-loop",
+        "description": "Unified Error Lab, transparent evidence-prioritized adaptive route, review queue and repair-transfer Practice Arena built on Stage75 records; local-first and no leaderboard",
+        "dependencies": [
+          "stage89-fsrs-scheduler",
+          "stage104-fsrs-study-plan",
+          "stage75-unified-focus",
+          "stage88-vocabulary-master"
+        ]
+      },
+      {
+        "id": "stage103-acl-collocation",
+        "version": "103.0.0-academic-collocation-lab",
+        "description": "Pearson ACL local import and integrity validation, eight POS-pattern families, separate recognition/application learning evidence and shared single FSRS-6 progress",
+        "dependencies": [
+          "stage88-vocabulary-master",
+          "stage89-fsrs-scheduler",
+          "stage104-fsrs-study-plan",
+          "stage90-learning-loop"
+        ]
+      },
+      {
+        "id": "stage107-writing-revision",
+        "version": "107.0.0-writing-revision-lexical-intelligence",
+        "description": "Local-first weakest-paragraph revision triage, prompt echo analysis, nuanced contextual paraphrase, personal ACL/AWL evidence matching, cautious grammar patterns and revision history",
+        "dependencies": [
+          "stage86-writing-studio",
+          "stage87-writing-assessment",
+          "stage88-vocabulary-master",
+          "stage103-acl-collocation",
+          "stage105-writing-guardrails",
+          "stage106-writing-ai-scoring"
+        ]
+      },
+      {
+        "id": "stage108-speaking-exam-mode",
+        "version": "108.0.0-speaking-exam-recording-mode",
+        "description": "Timed Speaking Part 1/3 question pacing, exact 60-second Part 2 preparation and 120-second speaking turn, Stage99 local recording/IndexedDB reuse",
+        "dependencies": [
+          "stage84-speaking-studio",
+          "stage99-speaking-mock"
+        ]
+      },
+      {
+        "id": "stage99-speaking-mock",
+        "version": "99.0.0-speaking-mock-engine",
+        "description": "Local-only three-part Speaking mock, timed response practice and IndexedDB recording bridge reused by Stage108/109/110",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager"
+        ]
+      },
+      {
+        "id": "stage97-computer-mode",
+        "version": "97.0.0-computer-mode",
+        "description": "On-demand Reading/Writing computer-mode exam workspace, loaded only on Mock route",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager"
+        ]
+      },
+      {
+        "id": "stage98-listening-mock",
+        "version": "98.0.0-listening-mock-voice",
+        "description": "On-demand Listening mock and local voice selection, loaded only on Mock route",
+        "dependencies": [
+          "legacy-core",
+          "backup-manager"
+        ]
+      },
+      {
+        "id": "stage100-full-mock",
+        "version": "100.1.0-full-mock-timed-sequence",
+        "description": "On-demand four-skill timed full mock conductor",
+        "dependencies": [
+          "stage97-computer-mode",
+          "stage98-listening-mock",
+          "stage99-speaking-mock"
+        ]
+      },
+      {
+        "id": "stage101-mock-diagnostic",
+        "version": "101.0.0-mock-diagnostic-action-plan",
+        "description": "On-demand full mock diagnostic and seven-day action plan",
+        "dependencies": [
+          "stage100-full-mock"
+        ]
+      },
+      {
+        "id": "stage102-mock-progress",
+        "version": "102.0.0-mock-progress-timeline",
+        "description": "On-demand longitudinal mock progress timeline",
+        "dependencies": [
+          "stage100-full-mock",
+          "stage101-mock-diagnostic"
+        ]
+      },
+      {
+        "id": "stage109-speaking-intelligence",
+        "version": "109.0.0-speaking-performance-intelligence",
+        "description": "Local RMS pause estimates, transcript-derived pace, learner-local AWL/ACL evidence, consent-gated Azure en-GB/en-US pronunciation assistance, server-side guardian approval and short-lived token gateway; never IELTS band scoring",
+        "dependencies": [
+          "stage108-speaking-exam-mode",
+          "stage103-acl-collocation",
+          "stage107-writing-revision"
+        ]
+      },
+      {
+        "id": "stage110-weekly-mentor-review-export",
+        "version": "110.0.0-weekly-mentor-review-export",
+        "description": "Local-only weekly packet with exactly two saved Writing drafts, one existing Speaking audio clip, linked rubric/transcript analysis, teacher comments and PDF/JSON/audio/ZIP exports; no automatic upload",
+        "dependencies": [
+          "stage86-writing-studio",
+          "stage87-writing-assessment",
+          "stage99-speaking-mock",
+          "stage106-writing-ai-scoring",
+          "stage109-speaking-intelligence"
+        ]
+      },
+      {
+        "id": "stage113-writing-calibration",
+        "version": "113.0.0-writing-evidence-calibration",
+        "description": "Local-only Simon Task 2 section index, Task 1 visual exemplar locators, official candidate benchmark transparency and non-statistical calibration safeguards; no publisher content copied",
+        "dependencies": [
+          "stage85-writing-source-bridge",
+          "stage86-writing-studio",
+          "stage87-writing-assessment",
+          "stage106-writing-ai-scoring",
+          "stage107-writing-revision",
+          "stage110-weekly-mentor-review-export"
+        ]
+      },
+      {
+        "id": "stage115-vocabulary-intelligence",
+        "version": "115.0.0-vocabulary-intelligence",
+        "description": "Learner-local AWL family recognition and sentence application, ACL evidence aggregation, source integrity reporting and separate AWL recognition/application cards on the single Stage89 FSRS-6 scheduler",
+        "dependencies": [
+          "stage88-vocabulary-master",
+          "stage89-fsrs-scheduler",
+          "stage103-acl-collocation",
+          "stage104-fsrs-study-plan",
+          "stage107-writing-revision",
+          "stage109-speaking-intelligence"
+        ]
+      },
+      {
+        "id": "stage116-platform-optimization",
+        "version": "116.0.0-platform-optimization",
+        "description": "Student-first responsive UX, accessible navigation, bounded PWA shell caching, measured audio metadata and visible storage degradation safeguards",
+        "dependencies": [
+          "stage115-vocabulary-intelligence",
+          "stage95-storage",
+          "stage96-data-loader"
+        ]
+      },
+      {
+        "id": "stage91-production-hardening",
+        "version": "91.0.0-production-hardening",
+        "description": "Final GOAT PWA/cache/storage diagnostics, non-destructive upgrade safeguards and offline-shell verification",
+        "dependencies": [
+          "stage90-learning-loop",
+          "backup-manager"
+        ]
+      },
+      {
+        "id": "stage92-final-release",
+        "version": "92.0.0-final-goat",
+        "description": "Final GOAT release gate: validates all registered modules, canonical curriculum and production release identity",
+        "dependencies": [
+          "stage91-production-hardening",
+          "stage90-learning-loop"
+        ]
+      }
+    ]
+  },
+  "on_demand_mock_loader": {
+    "definition_file": "assets/js/core/stage119-feature-loader.js",
+    "modules": [
+      {
+        "id": "stage97-computer-mode",
+        "path": "./assets/js/stages/stage97-computer-mode.js"
+      },
+      {
+        "id": "stage98-listening-mock",
+        "path": "./assets/js/stages/stage98-listening-mock-voice.js"
+      },
+      {
+        "id": "stage100-full-mock",
+        "path": "./assets/js/stages/stage100-full-mock.js"
+      },
+      {
+        "id": "stage101-mock-diagnostic",
+        "path": "./assets/js/stages/stage101-mock-diagnostic.js"
+      },
+      {
+        "id": "stage102-mock-progress",
+        "path": "./assets/js/stages/stage102-mock-progress-timeline.js"
+      }
+    ]
+  },
+  "service_worker": {
+    "file": "sw.js",
+    "cache_roles": [
+      "shell",
+      "audio-after-first-successful-online-access",
+      "per-day-data-shards-on-use",
+      "on-demand-module-cache",
+      "vocabulary-cache-on-use"
+    ]
+  },
+  "static_counts": {
+    "runtime_javascript_files": 67,
+    "runtime_javascript_bytes": 2368332,
+    "runtime_css_files": 50,
+    "runtime_css_bytes": 397955,
+    "static_relative_imports_found": 3,
+    "static_relative_imports": [
+      {
+        "owner": "tests/run_stage109_speech_worker.mjs",
+        "ref": "../serverless/stage109-azure-speech-token/worker.mjs"
+      },
+      {
+        "owner": "tests/run_stage119_smart_fix_worker.mjs",
+        "ref": "../serverless/cloudflare-worker/worker.mjs"
+      },
+      {
+        "owner": "tests/run_stage106_worker.mjs",
+        "ref": "../serverless/cloudflare-worker/worker.mjs"
+      }
+    ],
+    "unresolved_static_relative_imports": [],
+    "index_direct_references_missing": []
+  },
+  "scope_note": "This is a static dependency/entrypoint map. It does not claim that every registered module was exercised in a live browser session; dynamic URL construction and user navigation are documented separately where found."
+}
