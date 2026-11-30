@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "direction": "Listening source-first provenance and official-resource integration",
+  "date": "2026-11-28",
+  "baseline_source_file_count": 1161,
+  "baseline_files_missing": [],
+  "baseline_files_modified_count": 15,
+  "baseline_files_modified": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "baseline_sha256": "3a5e5b9f326ab67d5dfed9e08b074548935136e81dba5145bfc8517e87e96354",
+      "current_sha256": "97188a11d08325e2d95a90da0928be82c0e73e4498444c6ec6f844e277a56774",
+      "baseline_size_bytes": 5457,
+      "current_size_bytes": 5514
+    },
+    {
+      "path": "assets/css/stage82-listening-studio.css",
+      "baseline_sha256": "4bf01a70b1cc0c55993b4040582d2785ab04f6f3de5a15f10c887975b6cce71f",
+      "current_sha256": "623ab3c21d55b633cdc82d43beca7c74808119fa52e7b9b112cf5d95549d5071",
+      "baseline_size_bytes": 9637,
+      "current_size_bytes": 10130
+    },
+    {
+      "path": "assets/js/stages/stage82-listening-studio.js",
+      "baseline_sha256": "f2caf68a1b981c17dcbc95fdb3848f5e8d355db571cf6cfe3da6e44e235284c4",
+      "current_sha256": "d3bb0347595a483520c4aaa011ec542576b014de487b4451c85f16ae85c5fa16",
+      "baseline_size_bytes": 27077,
+      "current_size_bytes": 28890
+    },
+    {
+      "path": "assets/js/stages/stage98-listening-mock-voice.js",
+      "baseline_sha256": "016c1350d2ce58f8c8b1f86895bec023de9606372a07c723e4db57cb211a4ced",
+      "current_sha256": "0ab19225e54eafef824cbcfb5b75c8c8369295bff66e83370c30494a8c69230a",
+      "baseline_size_bytes": 48416,
+      "current_size_bytes": 48977
+    },
+    {
+      "path": "data/stage81-listening-source-bridge.json",
+      "baseline_sha256": "619f1f9df829ea99d9c833fc0f552ceb8f053f80d6b3816add728c2428302df1",
+      "current_sha256": "747d731abd82caa1d2d61d92f5bfb357bcfc80bd46eab260361cc549fe941316",
+      "baseline_size_bytes": 180578,
+      "current_size_bytes": 181040
+    },
+    {
+      "path": "data/stage98-listening-mocks.json",
+      "baseline_sha256": "d09417e4ddc295ec1a720c9fa71f133d5634f2fcf9686d26e0737dfa137df6fe",
+      "current_sha256": "3cde9e6411d4c16f325a9e529cbce252825f223b979df3ac06bfba4dc982913d",
+      "baseline_size_bytes": 74787,
+      "current_size_bytes": 75584
+    },
+    {
+      "path": "docs/STAGE82_BUILD_PREFLIGHT.json",
+      "baseline_sha256": "d0f9376c318b039558a0b9ccf12b97d1d1fa266cac8c8d5a77108ee759524f40",
+      "current_sha256": "1795520d3bdd1c2fd56ae9278b88d9e2784cc2b3263b4ce09dddd10c3991d512",
+      "baseline_size_bytes": 8443,
+      "current_size_bytes": 8582
+    },
+    {
+      "path": "docs/STAGE82_HTTP_SMOKE.json",
+      "baseline_sha256": "d1d149236bfe830c06f194aa526728613be1f081a00fb69105a6ed8a402ab85d",
+      "current_sha256": "86d03bb640dbf71142449d331f9f6ca9c439152d4e00c6db61225134ab367ce8",
+      "baseline_size_bytes": 4514,
+      "current_size_bytes": 4578
+    },
+    {
+      "path": "docs/STAGE98_LISTENING_MOCK_ARCHITECTURE_UZ.md",
+      "baseline_sha256": "7021c3eff2edf896064d9c2e3ca766987e128cc874967266c852aa1a0af67e74",
+      "current_sha256": "467e00d4dbda969a93d0592596363b1a8a477ce73cf95f82dce4935e33b0a40d",
+      "baseline_size_bytes": 2373,
+      "current_size_bytes": 2630
+    },
+    {
+      "path": "docs/STAGE98_LISTENING_MOCK_QA_REPORT_UZ.md",
+      "baseline_sha256": "40648c31c428ba96d05199d184fcef84ef8ea0a16f0ba1997fb490538779b71a",
+      "current_sha256": "5f75dec895eff45a000472586c2997c99ef764fe2be87fb189936c11e4403fe9",
+      "baseline_size_bytes": 1432,
+      "current_size_bytes": 1227
+    },
+    {
+      "path": "package.json",
+      "baseline_sha256": "5001c680d9c660eee0c89a25cc4204aa2b5e80011a9c492e7f2f3b2da70fae1e",
+      "current_sha256": "a8678d6938975649c50b054a44eb7de71a5c285553c8a94113ca14a60e84566e",
+      "baseline_size_bytes": 5617,
+      "current_size_bytes": 5668
+    },
+    {
+      "path": "sw.js",
+      "baseline_sha256": "39af6d0cf0d788ff66c7ff6ebab1c524dd30ac942297477ccfedce1e7d09fa04",
+      "current_sha256": "3e6980f0f1e82b58b79fac525bdf8a79d7190590e3d3e6ffab304d086600f5aa",
+      "baseline_size_bytes": 19457,
+      "current_size_bytes": 19478
+    },
+    {
+      "path": "tests/run_stage112_static_qa.py",
+      "baseline_sha256": "40b22f55aa9cf77e63ddda72a75bfa6699d0445159557a55ee26bc48c5b39c09",
+      "current_sha256": "aa4cd630b843675ffc37ed62f8e2914277f26563260f4dc0439ff8c09fbd114f",
+      "baseline_size_bytes": 6757,
+      "current_size_bytes": 6778
+    },
+    {
+      "path": "tests/run_stage82_http_smoke.py",
+      "baseline_sha256": "177faea158b73133922d6a9b035ed728ac9123898b05a6e73d960e7ea6cd8a1d",
+      "current_sha256": "153dc5cbb08e8bf894e29c9567bf21aa90f4a3f7fe2307272cba29fd36380df7",
+      "baseline_size_bytes": 4903,
+      "current_size_bytes": 4975
+    },
+    {
+      "path": "tests/run_stage82_preflight.py",
+      "baseline_sha256": "c6138b7b13817875d2c9cd4036d9e30e04503bd60a0a5967e79dd9e903342616",
+      "current_sha256": "115c99b46575d3f83d4319e2444383ed5828957accf0a0db4ef38ecc9a239b73",
+      "baseline_size_bytes": 14179,
+      "current_size_bytes": 14793
+    }
+  ],
+  "new_listening_direction_files_count": 4,
+  "new_listening_direction_files": [
+    {
+      "path": "LISTENING_01_RELEASE_NOTES_UZ.md",
+      "size_bytes": 2317,
+      "sha256": "470403506d6ad8946ee5ebd7f2ed0cf764065f39619db5fa52101f1f7ddf8a42"
+    },
+    {
+      "path": "docs/LISTENING_01_QA_REPORT_UZ.md",
+      "size_bytes": 3819,
+      "sha256": "91e64bc9d5f728fe0fd86af1d9002943fb0189d37da9fc7634fbdc473140faab"
+    },
+    {
+      "path": "docs/LISTENING_PROVENANCE_QA.json",
+      "size_bytes": 2274,
+      "sha256": "d8413967ed9712a7433697a38bd0ded344db50bd9f612fa89bfe3ec3b905ba98"
+    },
+    {
+      "path": "tests/run_listening_provenance_guard.py",
+      "size_bytes": 7320,
+      "sha256": "642cd5234723b94bbbc10713aa8cf9335853e310cafa73b156f9232d7c6c7c9c"
+    }
+  ],
+  "protected_invariants": {
+    "84_day_curriculum_sha256_lock": "PASS",
+    "84_existing_mp3_files_exact_manifest_size_and_sha256": "PASS",
+    "publisher_audio_or_question_content_in_public_zip": false,
+    "new_or_synthesized_audio_created": false
+  },
+  "validation": {
+    "listening_source_suites": "151/151 PASS",
+    "stage82_preflight": "57/57 PASS",
+    "stage82_http_smoke": "26/26 PASS",
+    "stage121_repository_release_gate": "26/26 PASS"
+  },
+  "limitations": [
+    "User-owned publisher audio binaries are not part of the baseline ZIP; importer acoustic matching is not tested until the personal archive is supplied locally.",
+    "Official IELTS/British Council audio is opened externally and is not mirrored into the public ZIP.",
+    "No live GitHub Pages deployment, remote GitHub Actions run, Android physical-device acceptance, or human expert acoustic review was performed.",
+    "The historical Stage82 release-check harness uses obsolete Stage84/86 assumptions and is not counted as a current Listening acceptance gate."
+  ]
+}

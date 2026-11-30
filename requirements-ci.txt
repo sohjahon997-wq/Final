@@ -1,0 +1,4 @@
+# Browser acceptance dependency; the exact version pins the matching Playwright browser build.
+playwright==1.65.2
+PyYAML==6.0.3
+tinycss2==1.5.1
